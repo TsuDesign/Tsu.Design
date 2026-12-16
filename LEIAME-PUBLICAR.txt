@@ -1,0 +1,20 @@
+Tsu. Design · site unificado v3.1
+
+COMO PUBLICAR (GitHub Pages)
+1. Descompacte o zip.
+2. Suba TODO o conteudo da pasta (index.html, css, js, img, video, vendor, robots.txt, sitemap.xml) para a raiz do repositorio TsuDesign/Tsu.Design, substituindo o site atual.
+3. Aguarde 1 a 2 minutos e abra https://tsudesign.github.io/Tsu.Design/ para conferir.
+4. Teste no celular: cartao 3D, envio de logo, videos e formulario (abre o WhatsApp).
+5. Cole o link no WhatsApp e veja se a imagem de previa aparece (se nao aparecer de primeira, o WhatsApp guarda cache: tente de novo em alguns minutos).
+
+SE USAR DOMINIO PROPRIO
+Troque o endereco https://tsudesign.github.io/Tsu.Design/ pelo novo em: index.html (canonical, og:url, og:image, twitter:image e bloco application/ld+json), robots.txt e sitemap.xml.
+
+O QUE MUDOU DA v3 PARA A v3.1
+- Imagem de previa (og:image/twitter:image) com endereco real, mais canonical e og:url.
+- robots.txt e sitemap.xml novos.
+- Dados estruturados do Google com horario (seg a sex, 8h as 18h), site, logo, imagem e cidades atendidas.
+- three.js (cartao 3D) agora vem da pasta vendor, sem depender de CDN.
+- Logo do topo e do rodape com fundo transparente (some a caixa preta no celular).
+- Botoes flutuantes nao cobrem mais "Goiania e regiao" no topo, no computador.
+- Botao do catalogo: "Ver o catalogo completo (PDF)".

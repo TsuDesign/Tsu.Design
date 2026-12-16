@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tsudesign.github.io/Tsu.Design/sitemap.xml
