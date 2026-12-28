@@ -120,6 +120,35 @@ var WHATSAPP = "5562992206897";
     }, { threshold: .35 }).observe(pj);
   }
 
+  /* ---------- mapa do Google com a área de atendimento: entra quando chega perto da tela ---------- */
+  var mapa = $("mapa"), solto = true;
+  try { solto = window.top === window.self; } catch (e) { solto = false; }
+  /* contorno e cidades em pixels do zoom 10 do Google, contados a partir do centro (-16.56, -49.21) */
+  var AREA = "-242,67 -139,-13 -12,-108 169,-230 202,-232 224,-222 235,-201 234,-146 227,-108 116,127 98,159 64,192 -11,228 -131,229";
+  var CID = [["Goiânia", -50, 94], ["Aparecida de Goiânia", -26, 201], ["Senador Canedo", 96, 116], ["Trindade", -206, 70], ["Goianira", -153, -39], ["Anápolis", 188, -174]];
+  function montaMapa() {
+    var W = mapa.clientWidth, Hh = mapa.clientHeight, k = Math.min(1, W / 540, Hh / 545), w = Math.round(W / k), h = Math.round(Hh / k), fs = 13.5 / Math.pow(k, .75);
+    var svg = '<svg class="mapa-area" viewBox="' + [-w / 2, -h / 2, w, h].join(" ") + '" aria-hidden="true"><path fill-rule="evenodd" d="M' + [-w, -h].join(",") + "H" + w + "V" + h + "H" + -w + "Z M" + AREA.split(" ").join("L") + 'Z"/><polygon points="' + AREA + '"/>';
+    CID.forEach(function (c) {
+      var l = c[0].length * fs * .56 + fs * 1.5, a = fs * 1.95;
+      svg += '<g transform="translate(' + c[1] + " " + c[2] + ')"><rect x="' + -l / 2 + '" y="' + -a / 2 + '" width="' + l + '" height="' + a + '" rx="' + a / 2 + '"/><text text-anchor="middle" y="' + fs * .35 + '" font-size="' + fs + '">' + c[0] + "</text></g>";
+    });
+    var p = document.createElement("div"); p.className = "mapa-g"; p.style.cssText = "width:" + w + "px;height:" + h + "px;transform:scale(" + k + ")";
+    p.innerHTML = '<iframe title="Mapa do Google com a área de atendimento da Tsu. Design" tabindex="-1" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?ll=-16.56,-49.21&amp;z=10&amp;t=m&amp;hl=pt-BR&amp;output=embed"></iframe>' + svg + "</svg>";
+    p.firstChild.addEventListener("load", function () { p.classList.add("ok"); });
+    var a = document.createElement("a"); a.className = "mapa-link"; a.href = "https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7"; a.target = "_blank"; a.rel = "noopener"; a.setAttribute("aria-label", "Abrir a Tsu. Design no Google Maps");
+    var velho = mapa.querySelector(".mapa-g"); if (velho) velho.replaceWith(p); else { mapa.appendChild(p); mapa.appendChild(a); }
+    mapa.dataset.w = W;
+  }
+  window.addEventListener("resize", function () { if (mapa && mapa.dataset.w && +mapa.dataset.w !== mapa.clientWidth) montaMapa(); });
+  if (mapa && solto && "IntersectionObserver" in window) {
+    var mio = new IntersectionObserver(function (l) {
+      if (!l[0].isIntersecting) return; mio.disconnect();
+      montaMapa();
+    }, { rootMargin: "700px 0px" });
+    mio.observe(mapa);
+  }
+
   /* ---------- soluções: galeria "Mais projetos" ---------- */
   var mb = $("maisBtn"), mg = $("maisGal");
   mb.addEventListener("click", function () {
