@@ -1,3 +1,5 @@
+@font-face{font-family:"Caprasimo";src:url(../fonts/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Raleway";src:url(../fonts/raleway.woff2) format("woff2");font-weight:100 900;font-display:swap}
 /* =========================================================================
    Tsu. Design — site
    Conceito: apresentação editorial, escura e silenciosa, em que o origami
@@ -582,7 +584,7 @@ table.specs td:first-child { font-weight: 700; color: var(--red); letter-spacing
 .foot-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: clamp(28px, 5vw, 80px); }
 .foot img { height: 44px; width: auto; }
 .foot-sum { margin-top: 20px; max-width: 24em; }
-.foot h6 { margin: 0 0 18px; font: 600 .66rem/1 var(--font-body); letter-spacing: .3em; text-transform: uppercase; color: var(--paper); }
+.foot .ft { margin: 0 0 18px; font: 600 .66rem/1 var(--font-body); letter-spacing: .3em; text-transform: uppercase; color: var(--paper); }
 .foot li + li { margin-top: 10px; }
 .foot a { text-decoration: none; transition: color .3s; }
 .foot a:hover { color: var(--paper); }
@@ -809,3 +811,115 @@ html:not(.rm) .qs-person.eli .qs-fl { animation: qs-bob 8.5s ease-in-out -3s inf
 
 /* v3.1 · ajustes finais */
 @media (min-width: 721px) { .hero-foot .wrap > :last-child { padding-right: 96px; } }
+
+/* =========================================================================
+   v4 · acertos finais
+   ========================================================================= */
+/* capa: do projeto à instalação */
+.pj { position: relative; background: var(--ink); }
+.pj-capa { position: relative; overflow: hidden; height: 61vw; }
+.pj-capa .ph { position: absolute; inset: 0 0 auto; height: 50vw; }
+.pj-capa .ph img { object-position: 50% 50%; }
+.pj-capa::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, #030406 0, rgba(3,4,6,0) 14%, rgba(3,4,6,0) 48%, rgba(3,4,6,.72) 68%, #030406 81.5%); }
+.pj-tx { position: absolute; z-index: 2; left: 0; right: 0; bottom: clamp(20px, 3vw, 48px); }
+.pj-tx h2 { max-width: 9.6em; font-size: clamp(2.3rem, 4.7vw, 4.6rem); }
+.pj-v { display: grid; grid-template-columns: minmax(240px, 400px) minmax(0, 1fr); gap: clamp(28px, 7vw, 120px); align-items: center; padding-block: clamp(40px, 5vw, 76px) var(--sp); }
+.pj-copy h3 { font-size: clamp(1.8rem, 3.8vw, 3.2rem); max-width: 13em; }
+.pj-l { margin-top: clamp(24px, 3vw, 40px); max-width: 34em; }
+.pj-l li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 24px; padding: 18px 0; border-top: 1px solid var(--hair); color: var(--mute); }
+.pj-l li:last-child { border-bottom: 1px solid var(--hair); }
+.pj-l b { color: var(--paper); font-weight: 600; }
+.pj-vid .vframe.playing .shade { display: block; }
+.pj-som { position: absolute; z-index: 3; left: 14px; bottom: 14px; min-height: 44px; padding: 0 16px; border: 1px solid var(--hair-2); background: rgba(3, 4, 6, .78); color: var(--paper); cursor: pointer; font: 600 .78rem/1 var(--font-body); }
+.pj-som:hover { background: var(--red-btn); }
+@media (max-width: 900px) {
+  .pj-capa { height: auto; min-height: 0; }
+  .pj-capa .ph { position: relative; height: auto; aspect-ratio: 5 / 4; }
+  .pj-capa .ph img { object-position: 72% 50%; }
+  .pj-capa::after { background: linear-gradient(180deg, #030406 0, rgba(3,4,6,0) 14%); }
+  .pj-tx { position: relative; bottom: auto; padding-top: 28px; }
+  .pj-v { grid-template-columns: minmax(0, 1fr); }
+  .pj-vid { width: 100%; max-width: 340px; margin-inline: auto; }
+  .pj-l li { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* avaliações: molduras claras com a dobra do origami */
+.stars { display: inline-flex; gap: 3px; color: #f7b52c; }
+.stars svg { width: 20px; height: 20px; }
+.gav { margin: 0; background: var(--paper); color: #1b1a1d; padding: 28px 26px; display: flex; flex-direction: column; gap: 12px; --f: 30px; }
+.gav figcaption { display: flex; align-items: center; gap: 14px; padding-right: 22px; }
+.gav .av { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #3c4856; color: #fff; font-weight: 700; font-size: 1.15rem; }
+.gav b { display: block; font-weight: 700; line-height: 1.3; }
+.gav small { display: block; color: #5d5960; font-size: .88rem; line-height: 1.5; }
+.gav .stars { color: #c97f00; }
+.gav blockquote { margin: 0; font-weight: 500; line-height: 1.6; overflow-wrap: anywhere; }
+.gav p, .vfeat-copy .gav p { color: #1b1a1d; margin: 0; max-width: none; }
+.gav blockquote p + p, .vfeat-copy .gav p + p { margin-top: .8em; }
+.gav-big { padding: clamp(28px, 4vw, 54px); --f: 44px; }
+.gav-big blockquote { font-size: clamp(1.02rem, 1.3vw, 1.18rem); }
+.gav-big blockquote p:first-child { font: 400 clamp(1.5rem, 2.5vw, 2.2rem)/1.15 var(--font-display); }
+.gav-so p { font-weight: 700; padding-right: 20px; }
+.gav-so li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 0; border-top: 1px solid rgba(27, 26, 29, .14); }
+.gav-so li b { font-weight: 600; }
+.gav-so .stars svg { width: 17px; height: 17px; }
+
+/* soluções: um card por segmento, empilhando no computador e no celular */
+.sol { top: calc(var(--head) + 2vh + var(--i, 0) * 8px); }
+.mais { margin-top: clamp(20px, 4vh, 48px); text-align: center; scroll-margin-top: 120px; }
+.mais-gal { margin-top: clamp(32px, 4vw, 56px); text-align: left; }
+.mais-gal .works-head { margin-top: 0; }
+.mais-gal .fold.work-img { overflow: hidden; }
+@media (max-width: 900px) {
+  .sol, .sol:nth-child(even) { position: sticky; top: calc(10px + var(--i, 0) * 5px); margin-bottom: 26svh; }
+  .sol:last-child { margin-bottom: 22px; }
+  .sol-in { grid-template-rows: auto 1fr; }
+  .sol .sol-media, .sol:nth-child(even) .sol-media { order: -1; aspect-ratio: auto; height: clamp(150px, 28svh, 420px); }
+  .sol-copy { gap: 14px; padding: 18px 20px 20px; }
+  .sol-copy > div:first-child { display: flex; align-items: center; gap: 14px; }
+  .sol-n { font-size: 2.7rem; }
+  .sol-kind, .sol-copy .sol-kind { margin: 0; font-size: .66rem; letter-spacing: .2em; line-height: 1.5; }
+  .sol-copy h3 { font-size: clamp(1.45rem, 6.4vw, 2.2rem); }
+  .sol-copy p { margin-top: 8px; font-size: .92rem; line-height: 1.5; }
+  .tags { gap: 6px; margin-top: 12px; }
+  .tags li { padding: 5px 9px 4px; font-size: .6rem; letter-spacing: .1em; }
+  .sol-links { gap: 12px 24px; }
+}
+@media (max-width: 900px) and (max-height: 620px) { .sol .tags { display: none; } }
+
+/* nfc: segundo vídeo */
+.np-2 { margin-top: clamp(36px, 5vw, 72px); padding-top: clamp(24px, 3vw, 40px); border-top: 1px solid var(--hair); }
+
+/* google e mapa */
+.s-google { background: var(--ink); }
+.g-head { display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: 26px 40px; align-items: end; margin-bottom: clamp(30px, 4vw, 56px); }
+.g-head h2 { max-width: 8em; }
+.g-nota { display: inline-flex; align-items: center; gap: 20px; text-decoration: none; }
+.g-nota > b { font: 400 clamp(3.4rem, 6vw, 5rem)/.9 var(--font-display); }
+.g-nota small { display: block; margin-top: 6px; color: var(--mute); font-size: .9rem; line-height: 1.4; }
+.g-nota .stars svg { width: 24px; height: 24px; }
+.g-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.g-mapa { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 68px); align-items: center; margin-top: clamp(48px, 6vw, 88px); padding-top: clamp(36px, 5vw, 68px); border-top: 1px solid var(--hair); }
+.mapa { position: relative; min-height: 500px; background: radial-gradient(70% 70% at 45% 60%, rgba(125, 10, 15, .62), transparent), var(--ink-2); border: 1px solid var(--hair); }
+.mapa svg { position: absolute; inset: 0; width: 100%; height: 100%; padding: 26px; }
+.mapa polygon { fill: rgba(238, 28, 37, .16); stroke: var(--red); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.mapa circle { fill: var(--paper); }
+.mapa text { fill: var(--paper); font: 600 14px var(--font-body); }
+.cid { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 22px; }
+.cid li { padding: 9px 16px; border: 1px solid var(--hair-2); font-weight: 600; }
+.g-onde p { color: var(--mute); margin-bottom: 24px; max-width: 26em; }
+@media (max-width: 1100px) { .g-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .g-head, .g-mapa { grid-template-columns: minmax(0, 1fr); } .mapa { min-height: 380px; } }
+@media (max-width: 620px) { .g-cards { grid-template-columns: minmax(0, 1fr); } }
+
+/* bolota do mapa no padrão das outras */
+.fab.gm .fab-ico { background: var(--red-btn); }
+.fab.gm:hover .fab-ico { background: var(--red); }
+.btn .pin-ico { flex: none; width: 20px; height: 20px; margin-right: 12px; }
+
+/* rodapé com atendimento */
+@media (min-width: 901px) { .foot-grid { grid-template-columns: minmax(0, 1.3fr) repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 56px); } }
+.menu { overflow-y: auto; }
+.menu a.m { flex: none; font-size: clamp(1.6rem, min(8vw, 5.2svh), 3rem); }
+@media (max-width: 560px) {
+  .btn { white-space: normal; text-align: center; line-height: 1.35; }
+}

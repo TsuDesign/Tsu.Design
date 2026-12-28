@@ -96,7 +96,7 @@
       crane.addEventListener("load", ok); crane.addEventListener("error", ok);
     });
     var fontP = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
-    var cap = new Promise(function (ok) { setTimeout(ok, 3200); });
+    var cap = new Promise(function (ok) { setTimeout(ok, 900); });
     return Promise.race([Promise.all([imgP, fontP]), cap]);
   }
 
@@ -116,15 +116,15 @@
     var pt = gsap.timeline();
     pt.to(logo, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 1.3, ease: "expo.out" }, 0)
       .to(count, {
-        v: 100, duration: 1.5, ease: "power2.inOut",
+        v: 100, duration: 2, ease: "power2.inOut",
         onUpdate: function () { var n = Math.round(count.v); cEl.textContent = n; bar.style.transform = "scaleX(" + (n / 100) + ")"; }
       }, 0);
     pt.eventCallback("onComplete", function () {
       ready.then(function () {
         var ex = gsap.timeline({ onComplete: done });
-        ex.to([logo, ".pre-meta"], { opacity: 0, y: -26, duration: 0.6, ease: "power2.in" })
-          .to("#pre", { yPercent: -100, duration: 1.15, ease: "expo.inOut" }, "-=0.25")
-          .add(introHero, "-=0.7");
+        ex.to([logo, ".pre-meta"], { opacity: 0, y: -18, duration: 0.2, ease: "power2.in" })
+          .to("#pre", { yPercent: -100, duration: 0.5, ease: "expo.inOut" }, "-=0.1")
+          .add(introHero, "-=0.45");
       });
     });
   } else {
@@ -169,6 +169,7 @@
 
   /* ---------- galeria de trabalhos: revelação da versão 1 (sobe / entra de lado / aproxima, escalonada) ---------- */
   $$("[data-r]").forEach(function (el) {
+    if (el.closest("#maisGal")) return;                        // a galeria escondida se revela ao abrir (ui.js)
     ST.create({ trigger: el, start: "top 90%", once: true, onEnter: function () { el.classList.add("in"); } });
   });
 
@@ -194,19 +195,13 @@
 
   /* ---------- soluções: cartas empilhadas ---------- */
   var mm = gsap.matchMedia();
-  mm.add("(min-width: 901px)", function () {
+  mm.add("(min-width: 1px)", function () {
     var sols = $$(".sol");
     sols.forEach(function (el, i) {
       var next = sols[i + 1]; if (!next) return;
       var inner = el.querySelector(".sol-in");
-      gsap.to(inner, { scale: 0.93, "--dim": 0.62, ease: "none", scrollTrigger: { trigger: next, start: "top 88%", end: "top " + (HEAD() + 40) + "px", scrub: true } });
+      gsap.to(inner, { scale: 0.93, "--dim": 0.62, ease: "none", scrollTrigger: { trigger: next, start: function () { return window.innerWidth > 900 ? "top 88%" : "top 62%"; }, end: function () { return "top " + (window.innerWidth > 900 ? HEAD() + 40 : 60) + "px"; }, scrub: true } });
     });
-    $$(".sol-media > img").forEach(function (img) {
-      if (img.parentNode.classList.contains("fit")) return;
-      gsap.fromTo(img, { yPercent: -4.5 }, { yPercent: 4.5, ease: "none", scrollTrigger: { trigger: img.parentNode, start: "top bottom", end: "bottom top", scrub: true } });
-    });
-  });
-  mm.add("(max-width: 900px)", function () {
     $$(".sol-media > img").forEach(function (img) {
       if (img.parentNode.classList.contains("fit")) return;
       gsap.fromTo(img, { yPercent: -4.5 }, { yPercent: 4.5, ease: "none", scrollTrigger: { trigger: img.parentNode, start: "top bottom", end: "bottom top", scrub: true } });

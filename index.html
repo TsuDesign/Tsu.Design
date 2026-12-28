@@ -25,9 +25,7 @@
 <meta name="twitter:image" content="https://tsudesign.github.io/Tsu.Design/img/og-tsu.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Tsu. Design", "description": "Comunicação visual em Goiânia e região: fachadas, letreiros luminosos, logo em acrílico, neon LED, adesivos, impressos e Card NFC, com projeto, produção e instalação.", "telephone": "+55 62 99220-6897", "areaServed": [{"@type": "City", "name": "Goiânia"}, {"@type": "City", "name": "Aparecida de Goiânia"}, {"@type": "City", "name": "Senador Canedo"}, {"@type": "City", "name": "Trindade"}, {"@type": "City", "name": "Goianira"}, {"@type": "City", "name": "Anápolis"}], "address": {"@type": "PostalAddress", "addressLocality": "Goiânia", "addressRegion": "GO", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/tsu.design.oficial/"], "founder": [{"@type": "Person", "name": "Natanael Ricardo Brito", "jobTitle": "CEO e fundador"}, {"@type": "Person", "name": "Eliade Brito", "jobTitle": "Fundadora e marketing"}], "foundingDate": "2026-05", "knowsAbout": ["Comunicação visual", "Fachadas", "Letreiros luminosos", "Logo em acrílico", "Neon LED", "Adesivação e plotagem", "Card NFC"], "url": "https://tsudesign.github.io/Tsu.Design/", "image": "https://tsudesign.github.io/Tsu.Design/img/og-tsu.jpg", "logo": "https://tsudesign.github.io/Tsu.Design/img/ICONTSU.png", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}]}</script>
 <meta name="theme-color" content="#030406">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Raleway:wght@200;300;400;500;600;700&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="fonts/caprasimo.woff2" crossorigin>
 <link rel="icon" type="image/png" href="img/ICONTSU.png">
 <link rel="apple-touch-icon" href="img/ICONTSU.png">
 <link rel="preload" as="image" href="img/tsu-crane.webp">
@@ -47,10 +45,10 @@
   setTimeout(function () { if (!window.__tsuReady) { d.classList.remove("mo", "pre-on"); } }, 7000);
 })();
 </script>
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
-<a class="skip" href="#quem-somos">Ir para o conteúdo</a>
+<a class="skip" href="#projeto">Ir para o conteúdo</a>
 
 <!-- ABERTURA -->
 <div class="pre" id="pre" aria-hidden="true">
@@ -64,29 +62,22 @@
 <header class="top" id="top">
   <div class="wrap top-in">
     <a class="brand" href="#inicio" aria-label="Tsu. Design, início"><img src="img/logo.png" alt="Tsu. Design" width="1260" height="460"></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#quem-somos">Quem somos</a>
-      <a href="#solucoes">Soluções</a>
-      <a href="#case-ponte">Case Ponte</a>
-      <a href="#trabalhos">Trabalhos</a>
-      <a href="#nfc">Card NFC</a>
-      <a href="#tsu-ai">Tsu.Aí</a>
-      <a href="#catalogo">Catálogo</a>
-    </nav>
+    <nav class="nav" aria-label="Principal"><a href="#case-ponte">Case Ponte</a><a href="#solucoes">Soluções</a><a href="#nfc">Card NFC</a><a href="#tsu-ai">Tsu.Aí</a><a href="#google">Avaliações</a><a href="#catalogo">Catálogo</a><a href="#quem-somos">Quem somos</a></nav>
     <a class="btn sm" href="#contato">Orçamento</a>
     <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
   </div>
 </header>
 <div class="menu" id="menu" aria-label="Menu" inert>
-  <a class="m" href="#quem-somos" style="--k:0"><span><small>01</small>Quem somos</span></a>
-  <a class="m" href="#solucoes" style="--k:1"><span><small>02</small>Soluções</span></a>
-  <a class="m" href="#depoimentos" style="--k:2"><span><small>03</small>Depoimentos</span></a>
-  <a class="m" href="#case-ponte" style="--k:3"><span><small>04</small>Case Ponte Capital</span></a>
-  <a class="m" href="#trabalhos" style="--k:4"><span><small>05</small>Trabalhos</span></a>
-  <a class="m" href="#nfc" style="--k:5"><span><small>06</small>Card NFC</span></a>
-  <a class="m" href="#tsu-ai" style="--k:6"><span><small>07</small>Tsu.Aí</span></a>
+  <a class="m" href="#projeto" style="--k:0"><span><small>01</small>Projeto completo</span></a>
+  <a class="m" href="#depoimentos" style="--k:1"><span><small>02</small>Depoimentos</span></a>
+  <a class="m" href="#case-ponte" style="--k:2"><span><small>03</small>Case Ponte Capital</span></a>
+  <a class="m" href="#solucoes" style="--k:3"><span><small>04</small>Soluções</span></a>
+  <a class="m" href="#nfc" style="--k:4"><span><small>05</small>Card NFC</span></a>
+  <a class="m" href="#tsu-ai" style="--k:5"><span><small>06</small>Tsu.Aí</span></a>
+  <a class="m" href="#google" style="--k:6"><span><small>07</small>Avaliações</span></a>
   <a class="m" href="#catalogo" style="--k:7"><span><small>08</small>Catálogo</span></a>
   <a class="m" href="#contato" style="--k:8"><span><small>09</small>Orçamento</span></a>
+  <a class="m" href="#quem-somos" style="--k:9"><span><small>10</small>Quem somos</span></a>
   <div class="menu-foot"><span>(62) 99220-6897</span><span>@tsu.design.oficial</span></div>
 </div>
 
@@ -116,7 +107,7 @@
     </div>
     <div class="hero-foot" data-hero="foot">
       <div class="wrap">
-        <a class="cue" href="#quem-somos"><i></i>Role</a>
+        <a class="cue" href="#projeto"><i></i>Role</a>
         <ol class="steps-mini" aria-label="Como trabalhamos"><li><b>1</b>Projeto</li><li><b>2</b>Produção</li><li><b>3</b>Instalação</li></ol>
         <p class="where">Goiânia e região</p>
       </div>
@@ -125,138 +116,26 @@
 
   <div class="marquee" data-speed="1" aria-hidden="true"><div class="mq-track"><div class="mq-set"><span>Neon LED</span><i></i><span>Logo em acrílico</span><i></i><span>Acrílico para sinalização</span><i></i><span>Adesivos e plotagem</span><i></i><span>Fachadas e banners</span><i></i><span>Windbanners</span><i></i><span>Panfletos e flyers</span><i></i><span>Cartões e materiais gráficos</span><i></i><span>Card NFC</span><i></i><span>Key Card NFC</span><i></i></div><div class="mq-set"><span>Neon LED</span><i></i><span>Logo em acrílico</span><i></i><span>Acrílico para sinalização</span><i></i><span>Adesivos e plotagem</span><i></i><span>Fachadas e banners</span><i></i><span>Windbanners</span><i></i><span>Panfletos e flyers</span><i></i><span>Cartões e materiais gráficos</span><i></i><span>Card NFC</span><i></i><span>Key Card NFC</span><i></i></div></div></div>
 
-  <!-- 2 · QUEM SOMOS -->
-  <section class="sec theme-ember qs" id="quem-somos" aria-labelledby="qs-title">
-    <svg class="facets" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-      <polygon class="fc" points="1200,0 1200,360 840,0" fill="#7d0a0f" opacity=".3"/>
-      <polygon class="fc" points="0,800 0,520 300,800" fill="#a10c12" opacity=".18"/>
-    </svg>
-    <div class="wrap">
-      <div class="qs-head">
-        <p class="eyebrow" data-fade><i></i><b>Quem somos</b> · Tsu. Design</p>
-        <h2 id="qs-title" data-split>Quem está por trás da <em>Tsu. Design</em></h2>
-        <p class="lead qs-story" data-fade>Somos cristãos e casados desde maio de 2026. Fundamos a Tsu. Design em maio de 2026 como projeto nosso, unindo nossas experiências para começar nossa vida de casados construindo algo juntos.</p>
+  <!-- 2 · DO PROJETO À INSTALAÇÃO -->
+  <section class="pj" id="projeto" aria-labelledby="pj-title">
+    <div class="pj-capa">
+      <div class="ph px"><img src="img/capa-projeto-2000.webp" srcset="img/capa-projeto-1000.webp 1000w, img/capa-projeto-2000.webp 2000w" sizes="(max-width:900px) 200vw, 100vw" alt="Natanael apresenta o painel da Ponte Capital, com as letras iluminadas em LED azul" width="2000" height="1000" loading="lazy"></div>
+      <div class="wrap pj-tx">
+        <p class="eyebrow" data-fade><i></i><b>Ponte Capital</b> · projeto completo</p>
+        <h2 id="pj-title" data-split>Tsu.Design do Projeto à <em>Instalação</em></h2>
       </div>
-
-      <div class="qs-stage">
-        <article class="qs-person nat" data-r="left">
-          <div class="qs-fl"><figure class="fold"><img src="img/quem-natanael.jpg" alt="Natanael Ricardo Brito, CEO e fundador da Tsu. Design" width="820" height="820" loading="lazy"></figure></div>
-          <p class="qs-role">CEO e fundador</p>
-          <h3>Natanael Ricardo Brito</h3>
-          <p>Trabalho com design gráfico desde 2017/2018 e com comunicação visual há mais de 3 anos. Na Tsu, cuido da direção criativa, projeto, produção e instalação: fachadas, acrílico, neon, adesivos e Card NFC, do desenho à entrega instalada.</p>
-        </article>
-
-        <figure class="qs-main fold">
-          <span class="ph"><img src="img/quem-casamento.jpg" alt="Natanael e Eliade, fundadores da Tsu. Design, abraçados em frente a uma capela, ela de vestido de noiva e véu, ele de terno preto" width="1000" height="1500" loading="lazy"></span>
-          <figcaption>Natanael e Eliade · fundadores</figcaption>
-        </figure>
-
-        <article class="qs-person eli" data-r="right">
-          <div class="qs-fl"><figure class="fold"><img src="img/quem-eliade.jpg" alt="Eliade Brito, fundadora da Tsu. Design e responsável pelo marketing" width="820" height="820" loading="lazy"></figure></div>
-          <p class="qs-role">Fundadora e marketing</p>
-          <h3>Eliade Brito</h3>
-          <p>Trabalho com marketing há 9 anos, com passagem por grandes empresas de Goiânia. Na Tsu, cuido da estratégia de marketing, organização dos vídeos e da forma como a marca se apresenta e vende.</p>
-        </article>
-      </div>
-
-      <div class="qs-together fold" data-fade>
-        <b>Juntos: <em>design + marketing.</em></b>
-        <p>Não entregamos só arte bonita: entregamos comunicação visual pensada para vender, com projeto, produção e instalação.</p>
-      </div>
-      <div class="cta-row qs-cta" data-fade>
-        <a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%20e%20Eliade%21%20Vi%20a%20p%C3%A1gina%20Quem%20somos%20no%20site%20da%20Tsu.%20Design%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Conversar com a gente</a>
-        <a class="btn ghost" href="#solucoes">Ver o que fazemos</a>
+    </div>
+    <div class="wrap pj-v">
+      <div class="pj-vid" id="pjVid" data-fade><div class="vframe" data-cursor="Som"><video playsinline loop preload="none" poster="video/ponte-projeto.webp" aria-label="O escritório da Ponte Capital pronto"><source src="video/ponte-projeto.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: o escritório da Ponte Capital pronto"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><button type="button" class="pj-som" hidden>Ativar som</button><span class="vdur">0:25</span></div></div>
+      <div class="pj-copy">
+        <h3 data-split>O escritório pronto, da recepção à sala de reunião</h3>
+        <ol class="pj-l" data-fade><li><b>Painel iluminado</b>Letra caixa com LED azul, na recepção</li><li><b>Vidro jateado</b>Faixa com a logo vazada, nas divisórias</li><li><b>Logo em acrílico</b>Branco e azul, na parede da sala</li></ol>
+        <div class="cta-row" data-fade><a class="btn " href="#case-ponte">Ver o case completo</a><a class="btn ghost" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20projeto%20da%20Ponte%20Capital%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um projeto assim</a></div>
       </div>
     </div>
   </section>
 
-  <!-- 3 · SOLUÇÕES (alto valor primeiro) -->
-  <section class="sec solucoes" id="solucoes" aria-labelledby="sol-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="eyebrow" data-fade><i></i><b>Soluções</b> · por segmento</p>
-          <h2 id="sol-title" data-split>O que a Tsu. Design <em>faz por você</em></h2>
-        </div>
-        <p class="note" data-fade>Cada solução com projeto, produção e instalação feitos pela Tsu. Design.</p>
-      </div>
-
-      <div class="sol-stack" id="solStack">
-        <article class="sol" style="--i:0">
-          <div class="sol-in fold">
-            <div class="sol-copy">
-              <div><div class="sol-n">01</div><p class="sol-kind">Fachadas &amp; Banners</p></div>
-              <div>
-                <h3>Fachadas, banners e <em>sinalização</em></h3>
-                <p>Fachadas em ACM, PVC expandido e lona, com ou sem retroiluminação. Banners, wind banners, faixas e sinalização interna e externa.</p>
-                <ul class="tags"><li>Fachada ACM</li><li>PVC expandido</li><li>Lona</li><li>Banner</li><li>Wind Banner</li><li>Faixa</li><li>Sinalização</li></ul>
-              </div>
-              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Fachadas">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20fachada%2C%20banner%20ou%20sinaliza%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
-            </div>
-            <div class="sol-media"><img src="img/sol-fachada-luminosa.jpg" alt="Painel luminoso da Ponte Capital com letras retroiluminadas em LED azul, e uma pessoa apresentando o letreiro" width="1200" height="1600" loading="lazy" style="object-position:50% 40%"><figure class="sol-inset fold"><img src="img/sol-fachada-natanael.jpg" alt="Natanael ao lado do painel luminoso da Ponte Capital" width="900" height="1600" loading="lazy" style="object-position:50% 38%"></figure></div>
-          </div>
-        </article>
-        <article class="sol" style="--i:1">
-          <div class="sol-in fold">
-            <div class="sol-copy">
-              <div><div class="sol-n">02</div><p class="sol-kind">Logo &amp; Letreiro em Acrílico</p></div>
-              <div>
-                <h3>Logo e letreiro em <em>acrílico</em></h3>
-                <p>Logo, letreiro, logo + letreiro, acrílico espelhado, com relevo, placas e com espaçador, para dar presença à sua marca dentro e fora do espaço.</p>
-                <ul class="tags"><li>Logo</li><li>Letreiro</li><li>Espelhado</li><li>Relevo</li><li>Placa</li><li>Espaçador</li></ul>
-              </div>
-              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Acrílico">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20letreiro%20ou%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
-            </div>
-            <div class="sol-media"><img src="img/sol-acrilico-rb.jpg" alt="Logo de escritório de advocacia em acrílico branco e dourado espelhado sobre parede de cimento queimado" width="1024" height="1914" loading="lazy" style="object-position:50% 52%"><figure class="sol-inset fold"><img src="img/sol-acrilico-ponte.jpg" alt="Logo Ponte Capital em acrílico branco e azul sobre parede cinza, com uma cadeira ao fundo" width="720" height="1280" loading="lazy" style="object-position:50% 40%"></figure></div>
-          </div>
-        </article>
-        <article class="sol" style="--i:2">
-          <div class="sol-in fold">
-            <div class="sol-copy">
-              <div><div class="sol-n">03</div><p class="sol-kind">Neon LED &amp; Luminosos</p></div>
-              <div>
-                <h3>Neon LED e <em>luminosos</em></h3>
-                <p>Neon LED, Neon LED Acrílico, Acrílico Espelhado e Recorte Especial, além de luminosos circulares de parede com adesivo, acrílico e iluminação.</p>
-                <ul class="tags"><li>Neon LED</li><li>Neon LED Acrílico</li><li>Acrílico Espelhado</li><li>Recorte Especial</li><li>Luminosos de parede</li></ul>
-              </div>
-              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Neon LED">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20Neon%20LED." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
-            </div>
-            <div class="sol-media"><img src="img/sol-neon-cafe.jpg" alt="Letreiro em neon LED nas cores verde-água, vermelho e branco quente, com a palavra Café" width="1200" height="1600" loading="lazy" style="object-position:50% 46%"><figure class="sol-inset fold"><img src="img/sol-neon-phelipe.jpg" alt="Letreiro em neon LED branco com o nome Phelipe Chumbo" width="1200" height="1600" loading="lazy" style="object-position:42% 40%"></figure></div>
-          </div>
-        </article>
-        <article class="sol" style="--i:3">
-          <div class="sol-in fold">
-            <div class="sol-copy">
-              <div><div class="sol-n">04</div><p class="sol-kind">Plotagem &amp; Adesivação</p></div>
-              <div>
-                <h3>Plotagem e adesivação em <em>carros</em></h3>
-                <p>Adesivos de recorte, impressão, transparente, de vitrine, perfurado e de parede, aplicados em veículos e superfícies. Impressos e materiais digitais também estão no catálogo.</p>
-                <ul class="tags"><li>Adesivo Recorte</li><li>Adesivo Impressão</li><li>Adesivo Perfurado</li><li>Adesivo de Vitrine</li><li>Adesivo de Parede</li></ul>
-              </div>
-              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Adesivos">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20plotagem%20ou%20adesiva%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
-            </div>
-            <div class="sol-media"><img src="img/sol-plotagem-carro.jpg" alt="Logo Ponte Capital aplicada em adesivo na traseira de uma caminhonete" width="1280" height="960" loading="lazy" style="object-position:38% 50%"></div>
-          </div>
-        </article>
-        <article class="sol" style="--i:4">
-          <div class="sol-in fold">
-            <div class="sol-copy">
-              <div><div class="sol-n">05</div><p class="sol-kind">Cards &amp; Key Cards NFC</p></div>
-              <div>
-                <h3>Cards e Key Cards <em>NFC</em></h3>
-                <p>Card NFC e Key Card NFC personalizados com a sua marca. Com um toque do celular, seu cliente abre o Instagram, o WhatsApp ou o site da sua empresa.</p>
-                <ul class="tags"><li>Card NFC</li><li>Key Card NFC</li></ul>
-              </div>
-              <div class="sol-links"><a class="link" href="#nfc">Conhecer o Card NFC <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20Card%20NFC." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
-            </div>
-            <div class="sol-media fit" style="--bgimg:url(../img/sol-cards-nfc.jpg)"><img src="img/sol-cards-nfc.jpg" alt="Card NFC branco de 5 por 9 centímetros e Key Card NFC preto de 5 por 5 centímetros com chaveiro, ambos com 2 milímetros de espessura" width="1536" height="1024" loading="lazy"></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 · DEPOIMENTOS -->
+  <!-- 3 · DEPOIMENTOS -->
   <section class="sec theme-ember depo" id="depoimentos" aria-labelledby="depo-title">
     <svg class="facets" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
       <polygon class="fc" points="1200,0 1200,320 880,0" fill="#7d0a0f" opacity=".3"/>
@@ -281,54 +160,14 @@
           <div class="vmeta"><p class="vtag">Depoimento</p><p class="vname">Ponte Capital</p></div>
         </div>
         <div class="vfeat-copy">
-          <p class="eyebrow" data-fade><i></i><b>Em destaque</b> · depoimento</p>
-          <h3 data-split>Quem recebeu o projeto conta como foi</h3>
-          <p data-fade>Assista ao depoimento da Ponte Capital, cliente que recebeu da Tsu. Design o painel retroiluminado e a logo em acrílico, do projeto à instalação.</p>
-          <p class="panel-note note" data-fade>Toque no play para assistir, com som.</p>
-          <div class="cta-row" data-fade><a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20os%20depoimentos%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um orçamento</a></div>
+          <div data-fade><figure class="gav fold gav-big"><figcaption><span class="av" aria-hidden="true">R</span><span><b>Robson Salvador de Oliveira</b><small>Avaliação no Google</small></span></figcaption><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span><blockquote><p>Nossa comunicação visual está completa!</p><p>Letreiro iluminado em aço galvanizado com LED, logo em acrílico na sala de reunião, jateado nos vidros, plotagem da camionete e cartões NFC: tudo personalizado, do projeto à instalação, pela @tsu.design.oficial.</p><p>Um trabalho completo e de excelência, com atenção em cada detalhe. Obrigado pela parceria!</p></blockquote></figure></div>
+          <div class="cta-row" data-fade><a class="btn " href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20os%20depoimentos%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.5 28.5l6.4-1.7A12.5 12.5 0 1 0 16 3.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path fill="currentColor" transform="translate(8.2 8.2) scale(.65)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Quero um projeto assim</a><a class="btn ghost" href="https://www.instagram.com/tsu.design.oficial/" target="_blank" rel="noopener"><svg class="ig-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Mais projetos no Instagram</a></div>
         </div>
       </div>
-
-      <div class="vhead">
-        <h3 data-split>Mais vídeos e resultados</h3>
-        <div class="vnav-row">
-          <button type="button" class="vnav" id="vprev" aria-label="Vídeos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg></button>
-          <button type="button" class="vnav" id="vnext" aria-label="Próximos vídeos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg></button>
-        </div>
-      </div>
-      <ul class="vtrack" id="vtrack" aria-label="Vídeos de clientes e resultados" data-fade>
-        <li class="vcard">
-          <div class="vframe" data-cursor="Play">
-            <video controls playsinline preload="none" poster="video/resultado-ponte-capital.jpg" aria-label="Letreiro iluminado da Ponte Capital instalado"><source src="video/resultado-ponte-capital.mp4" type="video/mp4"></video>
-            <span class="shade"></span>
-            <button type="button" class="vplay" aria-label="Assistir: Letreiro iluminado da Ponte Capital instalado"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button>
-            <span class="vdur">0:25</span>
-          </div>
-          <div class="vmeta"><p class="vtag">Resultado</p><p class="vname">Ponte Capital · Letreiro iluminado</p></div>
-        </li>
-        <li class="vcard">
-          <div class="vframe" data-cursor="Play">
-            <video controls playsinline preload="none" poster="video/case-ponte-capital-letra-caixa.jpg" aria-label="Case do letreiro em letra caixa da Ponte Capital"><source src="video/case-ponte-capital-letra-caixa.mp4" type="video/mp4"></video>
-            <span class="shade"></span>
-            <button type="button" class="vplay" aria-label="Assistir: Case do letreiro em letra caixa da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button>
-            <span class="vdur">0:55</span>
-          </div>
-          <div class="vmeta"><p class="vtag">Case</p><p class="vname">Ponte Capital · Letra caixa em LED</p></div>
-        </li>
-        <li class="vcard">
-          <div class="vframe" data-cursor="Play">
-            <video controls playsinline preload="none" poster="video/tsu-card-key-card-nfc.jpg" aria-label="Apresentação do Card e Key Card NFC da Tsu. Design"><source src="video/tsu-card-key-card-nfc.mp4" type="video/mp4"></video>
-            <span class="shade"></span>
-            <button type="button" class="vplay" aria-label="Assistir: Apresentação do Card e Key Card NFC da Tsu. Design"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button>
-            <span class="vdur">0:30</span>
-          </div>
-          <div class="vmeta"><p class="vtag">Tsu. Design</p><p class="vname">Card &amp; Key Card NFC</p></div>
-        </li>
-      </ul>
     </div>
   </section>
 
-  <!-- 5 · CASE PONTE CAPITAL -->
+  <!-- 4 · CASE PONTE CAPITAL -->
   <section class="sec theme-blood case" id="case-ponte" aria-labelledby="case-title">
     <svg class="facets" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
       <polygon class="fc" points="0,0 0,300 360,0" fill="#7d0a0f" opacity=".32"/>
@@ -347,10 +186,10 @@
         <div class="deck-bar" data-fade>
           <div class="deck-tabs" role="tablist" aria-label="Itens do case Ponte Capital">
           <button type="button" role="tab" class="deck-tab" data-tab data-to="0" aria-selected="true" tabindex="0"><b>01</b>Acrílico</button>
-          <button type="button" role="tab" class="deck-tab" data-tab data-to="1" aria-selected="false" tabindex="-1"><b>02</b>Luminoso</button>
-          <button type="button" role="tab" class="deck-tab" data-tab data-to="4" aria-selected="false" tabindex="-1"><b>03</b>Cards NFC</button>
-          <button type="button" role="tab" class="deck-tab" data-tab data-to="5" aria-selected="false" tabindex="-1"><b>04</b>Faixas em jateado</button>
-          <button type="button" role="tab" class="deck-tab" data-tab data-to="6" aria-selected="false" tabindex="-1"><b>05</b>Plot da caminhonete</button>
+          <button type="button" role="tab" class="deck-tab" data-tab data-to="3" aria-selected="false" tabindex="-1"><b>02</b>Luminoso</button>
+          <button type="button" role="tab" class="deck-tab" data-tab data-to="8" aria-selected="false" tabindex="-1"><b>03</b>Cards NFC</button>
+          <button type="button" role="tab" class="deck-tab" data-tab data-to="9" aria-selected="false" tabindex="-1"><b>04</b>Faixas em jateado</button>
+          <button type="button" role="tab" class="deck-tab" data-tab data-to="11" aria-selected="false" tabindex="-1"><b>05</b>Plot da caminhonete</button>
           </div>
           <div class="deck-nav">
             <button type="button" class="vnav" data-prev aria-label="Item anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg></button>
@@ -362,9 +201,21 @@
           <button type="button" class="cs-media fold" style="--ar:.5625" data-cap="Logo em acrílico · Ponte Capital" data-full="img/sol-acrilico-ponte.jpg" data-cursor="Ampliar" aria-label="Ampliar foto: Logo em acrílico · Ponte Capital"><span class="ph"><img src="img/sol-acrilico-ponte.jpg" alt="Logo Ponte Capital em acrílico branco e azul sobre parede cinza, com uma cadeira ao fundo" width="720" height="1280" loading="lazy" style="object-position:50% 40%"></span></button>
           <div class="cs-meta"><p class="cs-tag"><b>01</b>Acrílico</p><h3>Logo em acrílico na parede da sala</h3><p>Logo da Ponte Capital em acrílico branco e azul, aplicada na parede com acabamento limpo e instalação no local.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
         </article>
+        <article class="cs-card" data-item style="--ar:1.1385">
+          <button type="button" class="cs-media fold" style="--ar:1.1385" data-cap="Sala de reunião · Ponte Capital" data-full="img/ponte-sala-1093.webp" data-cursor="Ampliar" aria-label="Ampliar foto: Sala de reunião"><span class="ph"><img src="img/ponte-sala-1093.webp" alt="Sala de reunião da Ponte Capital com a logo em acrílico na parede cinza" width="1093" height="960" loading="lazy" style="object-position:50% 50%"></span></button>
+          <div class="cs-meta"><p class="cs-tag"><b>01</b>Acrílico</p><h3>Sala de reunião</h3><p>A sala pronta, com a logo em acrílico centralizada na parede.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
+        </article>
+        <article class="cs-card" data-item style="--ar:0.8">
+          <button type="button" class="cs-media fold" style="--ar:0.8" data-cap="Detalhe do acrílico · Ponte Capital" data-full="img/ponte-acrilico-detalhe-720.webp" data-cursor="Ampliar" aria-label="Ampliar foto: Detalhe do acrílico"><span class="ph"><img src="img/ponte-acrilico-detalhe-720.webp" alt="Detalhe da logo da Ponte Capital em acrílico branco e azul" width="720" height="900" loading="lazy" style="object-position:50% 50%"></span></button>
+          <div class="cs-meta"><p class="cs-tag"><b>01</b>Acrílico</p><h3>Detalhe do acrílico</h3><p>Recorte fiel à marca, com espessura e sombra na parede.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
+        </article>
         <article class="cs-card" data-item style="--ar:.5625">
-          <div class="cs-media vid" style="--ar:.5625"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/case-ponte-fachada-luminosa.jpg" aria-label="Fachada luminosa da Ponte Capital"><source src="video/case-ponte-fachada-luminosa.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Fachada luminosa da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:25</span></div></div>
+          <div class="cs-media vid" style="--ar:.5625"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/ponte-projeto.webp" aria-label="Fachada luminosa da Ponte Capital"><source src="video/ponte-projeto.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Fachada luminosa da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:25</span></div></div>
           <div class="cs-meta"><p class="cs-tag"><b>02</b>Luminoso</p><h3>Painel luminoso em vídeo</h3><p>O painel retroiluminado em LED azul, a faixa em jateado e a logo em acrílico, mostrados de perto no vídeo do resultado.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20painel%20luminoso." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
+        </article>
+        <article class="cs-card" data-item style="--ar:0.5625">
+          <button type="button" class="cs-media fold" style="--ar:0.5625" data-cap="Recepção da Ponte Capital · Ponte Capital" data-full="img/ponte-recepcao-720.webp" data-cursor="Ampliar" aria-label="Ampliar foto: Recepção da Ponte Capital"><span class="ph"><img src="img/ponte-recepcao-720.webp" alt="Recepção da Ponte Capital com o painel iluminado na parede de concreto" width="720" height="1280" loading="lazy" style="object-position:50% 50%"></span></button>
+          <div class="cs-meta"><p class="cs-tag"><b>02</b>Luminoso</p><h3>Recepção da Ponte Capital</h3><p>O painel aceso sobre o concreto, atrás da mesa da recepção.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20painel%20luminoso." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
         </article>
         <article class="cs-card" data-item style="--ar:.75">
           <button type="button" class="cs-media fold" style="--ar:.75" data-cap="Painel luminoso · Ponte Capital" data-full="img/sol-fachada-luminosa.jpg" data-cursor="Ampliar" aria-label="Ampliar foto: Painel luminoso · Ponte Capital"><span class="ph"><img src="img/sol-fachada-luminosa.jpg" alt="Painel luminoso da Ponte Capital com letras iluminadas em LED azul, e uma pessoa apresentando o letreiro" width="1200" height="1600" loading="lazy" style="object-position:50% 50%"></span></button>
@@ -374,6 +225,10 @@
           <button type="button" class="cs-media fold" style="--ar:.5625" data-cap="Painel luminoso · Natanael e a Ponte Capital" data-full="img/sol-fachada-natanael.jpg" data-cursor="Ampliar" aria-label="Ampliar foto: Painel luminoso · Natanael e a Ponte Capital"><span class="ph"><img src="img/sol-fachada-natanael.jpg" alt="Natanael ao lado do painel luminoso da Ponte Capital, apresentando o letreiro" width="900" height="1600" loading="lazy" style="object-position:50% 40%"></span></button>
           <div class="cs-meta"><p class="cs-tag"><b>02</b>Luminoso</p><h3>Letreiro de perto</h3><p>Detalhe do letreiro luminoso da Ponte Capital, com as letras brilhando sobre a placa escura.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20painel%20luminoso." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
         </article>
+        <article class="cs-card" data-item style="--ar:0.5625">
+          <div class="cs-media vid" style="--ar:0.5625"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/ponte-letra-caixa.webp" aria-label="Case do letreiro em letra caixa da Ponte Capital"><source src="video/case-ponte-capital-letra-caixa.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Case do letreiro em letra caixa da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:55</span></div></div>
+          <div class="cs-meta"><p class="cs-tag"><b>02</b>Luminoso</p><h3>Letra caixa em LED</h3><p>Do desenho ao letreiro aceso: como o painel foi feito.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20letreiro%20em%20letra%20caixa." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
+        </article>
         <article class="cs-card" data-item style="--ar:.5625">
           <div class="cs-media vid" style="--ar:.5625"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/case-ponte-cards-nfc.jpg" aria-label="Cards e Key Cards NFC da Ponte Capital"><source src="video/case-ponte-cards-nfc.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Cards e Key Cards NFC da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:13</span></div></div>
           <div class="cs-meta"><p class="cs-tag"><b>03</b>Cards NFC</p><h3>Cards e Key Cards NFC</h3><p>Cards e chaveiros NFC com a marca da Ponte Capital: encostou o celular, abriu.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20Card%20e%20Key%20Card%20NFC." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
@@ -381,6 +236,10 @@
         <article class="cs-card" data-item style="--ar:.5625">
           <div class="cs-media vid" style="--ar:.5625"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/case-ponte-jateado.jpg" aria-label="Aplicação de faixa em adesivo jateado da Ponte Capital"><source src="video/case-ponte-jateado.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Aplicação de faixa em adesivo jateado da Ponte Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:25</span></div></div>
           <div class="cs-meta"><p class="cs-tag"><b>04</b>Faixas em jateado</p><h3>Faixa em adesivo jateado</h3><p>Aplicação da faixa em adesivo jateado no vidro, com a logo vazada para dar privacidade sem perder a marca.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20faixa%20em%20adesivo%20jateado." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
+        </article>
+        <article class="cs-card" data-item style="--ar:0.5625">
+          <button type="button" class="cs-media fold" style="--ar:0.5625" data-cap="Corredor em vidro jateado · Ponte Capital" data-full="img/ponte-corredor-720.webp" data-cursor="Ampliar" aria-label="Ampliar foto: Corredor em vidro jateado"><span class="ph"><img src="img/ponte-corredor-720.webp" alt="Corredor da Ponte Capital com faixa jateada nas portas de vidro" width="720" height="1280" loading="lazy" style="object-position:50% 50%"></span></button>
+          <div class="cs-meta"><p class="cs-tag"><b>04</b>Faixas em jateado</p><h3>Corredor em vidro jateado</h3><p>A faixa segue pelas portas e divisórias, com a mesma altura.</p><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20case%20da%20Ponte%20Capital%20e%20quero%20um%20or%C3%A7amento%20de%20faixa%20em%20adesivo%20jateado." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div>
         </article>
         <article class="cs-card" data-item style="--ar:1.3333">
           <button type="button" class="cs-media fold" style="--ar:1.3333" data-cap="Plotagem da caminhonete · Ponte Capital" data-full="img/sol-plotagem-carro.jpg" data-cursor="Ampliar" aria-label="Ampliar foto: Plotagem da caminhonete · Ponte Capital"><span class="ph"><img src="img/sol-plotagem-carro.jpg" alt="Logo Ponte Capital aplicada em adesivo na traseira de uma caminhonete" width="1280" height="960" loading="lazy" style="object-position:36% 50%"></span></button>
@@ -404,112 +263,219 @@
 
   <div class="marquee rev" data-speed="-1" aria-hidden="true"><div class="mq-track"><div class="mq-set"><span>Acrílico</span><i></i><span>Luminoso</span><i></i><span>Cards NFC</span><i></i><span>Faixas em jateado</span><i></i><span>Plotagem da caminhonete</span><i></i><span>Ponte Capital</span><i></i><span>Acrílico</span><i></i><span>Luminoso</span><i></i><span>Cards NFC</span><i></i><span>Faixas em jateado</span><i></i><span>Plotagem da caminhonete</span><i></i><span>Ponte Capital</span><i></i></div><div class="mq-set"><span>Acrílico</span><i></i><span>Luminoso</span><i></i><span>Cards NFC</span><i></i><span>Faixas em jateado</span><i></i><span>Plotagem da caminhonete</span><i></i><span>Ponte Capital</span><i></i><span>Acrílico</span><i></i><span>Luminoso</span><i></i><span>Cards NFC</span><i></i><span>Faixas em jateado</span><i></i><span>Plotagem da caminhonete</span><i></i><span>Ponte Capital</span><i></i></div></div></div>
 
-  <!-- 6 · TRABALHOS FEITOS E INSTALADOS -->
-  <section class="sec theme-ember-l works-sec" id="trabalhos" aria-labelledby="trab-title">
+  <!-- 5 · SOLUÇÕES (alto valor primeiro) -->
+  <section class="sec solucoes" id="solucoes" aria-labelledby="sol-title">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <p class="eyebrow" data-fade><i></i><b>Trabalhos</b> · feitos e instalados</p>
-          <h2 id="trab-title" data-split>Trabalhos feitos e <em>instalados</em></h2>
+          <p class="eyebrow" data-fade><i></i><b>Soluções</b> · por segmento</p>
+          <h2 id="sol-title" data-split>O que a Tsu. Design <em>faz por você</em></h2>
         </div>
-        <p class="note" data-fade>Painéis iluminados, logos em acrílico, neon e muito mais, projetados, produzidos e instalados pela Tsu. Design.</p>
+        <p class="note" data-fade>Cada solução com projeto, produção e instalação feitos pela Tsu. Design.</p>
       </div>
 
-      <div class="feat">
-        <figure class="feat-main fold" data-r="zoom">
-          <button type="button" data-cap="Painel iluminado · Ponte Capital" data-set="painel" data-full="img/ponte-main.jpg" data-cursor="Ampliar">
-            <span class="ph"><img src="img/ponte-main-sq.jpg" alt="Painel retroiluminado em LED azul da Ponte Capital, com Natanael apresentando o letreiro" width="900" height="1000" loading="lazy"></span>
-                      </button>
-          <figcaption><b>Destaque</b><span>Ponte Capital · Painel retroiluminado</span></figcaption>
-        </figure>
-        <div class="feat-side">
-          <div class="feat-copy" data-r="right">
-            <p class="eyebrow" data-fade><i></i><b>Mesma marca</b> · duas soluções</p>
-            <h3 data-split>Do painel que brilha ao acrílico que impõe presença</h3>
-            <p data-fade>Letreiro iluminado na recepção e logo em acrílico na sala: a identidade da Ponte Capital aplicada com acabamento limpo e instalação no local.</p>
-            <div class="cta-row" data-fade><a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20letreiro%20ou%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Quero um assim</a></div>
+      <div class="sol-stack" id="solStack">
+        <article class="sol" style="--i:0">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">01</div><p class="sol-kind">Fachadas</p></div>
+              <div>
+                <h3>Fachadas para <em>empresas</em></h3>
+                <p>Fachadas em ACM, PVC expandido e lona, com ou sem retroiluminação, para lojas, clínicas, escritórios e franquias.</p>
+                <ul class="tags"><li>Fachada ACM</li><li>PVC expandido</li><li>Lona</li><li>Reforma</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Fachadas">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Quero%20um%20or%C3%A7amento%20de%20fachada." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/best-fachada-960.webp" alt="Fachada da cafeteria The Best Coffee, com painel verde, marca em relevo e wind banners na entrada" width="960" height="1280" loading="lazy" style="object-position:50% 28%"></div>
           </div>
-          <figure class="feat-sec fold" data-r="left">
-            <button type="button" data-cap="Logo em acrílico · Ponte Capital" data-full="img/ponte-acrilico-full.jpg" data-cursor="Ampliar">
-              <span class="ph"><img src="img/ponte-acrilico-wide.jpg" alt="Logo Ponte Capital em acrílico branco e azul sobre parede cinza" width="720" height="405" loading="lazy"></span>
-            </button>
-            <figcaption><b>Acrílico</b><span>Ponte Capital · Logo em acrílico</span></figcaption>
-          </figure>
-        </div>
+        </article>
+        <article class="sol" style="--i:1">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">02</div><p class="sol-kind">Painéis &amp; Letreiros iluminados</p></div>
+              <div>
+                <h3>Painéis e letreiros <em>iluminados</em></h3>
+                <p>Letra caixa e logo com luz de LED por trás, em aço galvanizado ou PVC expandido, para recepções e fachadas.</p>
+                <ul class="tags"><li>Letra caixa</li><li>Logo iluminada</li><li>Aço galvanizado</li><li>PVC expandido</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Logos iluminadas">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Quero%20um%20or%C3%A7amento%20de%20painel%20ou%20letreiro%20iluminado." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/sol-fachada-luminosa.jpg" alt="Painel luminoso da Ponte Capital com letras retroiluminadas em LED azul, e uma pessoa apresentando o letreiro" width="1200" height="1600" loading="lazy" style="object-position:50% 40%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:2">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">03</div><p class="sol-kind">Logo &amp; Letreiro em Acrílico</p></div>
+              <div>
+                <h3>Logo e letreiro em <em>acrílico</em></h3>
+                <p>Logo, letreiro, logo + letreiro, acrílico espelhado, com relevo, placas e com espaçador, para dar presença à sua marca dentro e fora do espaço.</p>
+                <ul class="tags"><li>Logo</li><li>Letreiro</li><li>Espelhado</li><li>Relevo</li><li>Placa</li><li>Espaçador</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Acrílico">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20letreiro%20ou%20logo%20em%20acr%C3%ADlico." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/sol-acrilico-rb.jpg" alt="Logo de escritório de advocacia em acrílico branco e dourado espelhado sobre parede de cimento queimado" width="1024" height="1914" loading="lazy" style="object-position:50% 52%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:3">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">04</div><p class="sol-kind">Neon LED &amp; Luminosos</p></div>
+              <div>
+                <h3>Neon LED e <em>luminosos</em></h3>
+                <p>Neon LED, Neon LED Acrílico, Acrílico Espelhado e Recorte Especial, além de luminosos circulares de parede com adesivo, acrílico e iluminação.</p>
+                <ul class="tags"><li>Neon LED</li><li>Neon LED Acrílico</li><li>Acrílico Espelhado</li><li>Recorte Especial</li><li>Luminosos de parede</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Neon LED">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20Neon%20LED." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/sol-neon-cafe.jpg" alt="Letreiro em neon LED nas cores verde-água, vermelho e branco quente, com a palavra Café" width="1200" height="1600" loading="lazy" style="object-position:50% 46%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:4">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">05</div><p class="sol-kind">Plotagem &amp; Adesivação</p></div>
+              <div>
+                <h3>Plotagem e adesivação em <em>carros</em></h3>
+                <p>A marca da sua empresa em carros, caminhonetes e frotas, com adesivo de recorte, impresso ou perfurado para vidro traseiro.</p>
+                <ul class="tags"><li>Adesivo Recorte</li><li>Adesivo Impressão</li><li>Adesivo Perfurado</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Adesivos">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20plotagem%20ou%20adesiva%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/sol-plotagem-carro.jpg" alt="Logo Ponte Capital aplicada em adesivo na traseira de uma caminhonete" width="1280" height="960" loading="lazy" style="object-position:38% 50%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:5">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">06</div><p class="sol-kind">Vidros jateados</p></div>
+              <div>
+                <h3>Vidros <em>jateados</em></h3>
+                <p>Faixas e películas em adesivo jateado para divisórias, portas e vitrines, com a marca aplicada e privacidade para o ambiente.</p>
+                <ul class="tags"><li>Adesivo jateado</li><li>Divisórias</li><li>Portas</li><li>Vitrines</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Adesivos">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Quero%20um%20or%C3%A7amento%20de%20adesivo%20jateado." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/maispower-797.webp" alt="Divisória de vidro da Mais Power com adesivo jateado, faixas verdes e a marca no centro" width="797" height="652" loading="lazy" style="object-position:56% 55%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:6">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">07</div><p class="sol-kind">Banners &amp; Sinalização</p></div>
+              <div>
+                <h3>Wind banners, banners e <em>sinalização</em></h3>
+                <p>Banners, wind banners, faixas e sinalização interna e externa, para a sua empresa ser vista da rua.</p>
+                <ul class="tags"><li>Wind Banner</li><li>Banner</li><li>Faixa</li><li>Sinalização</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Banners e sinalização">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Quero%20um%20or%C3%A7amento%20de%20wind%20banner%2C%20banner%20ou%20sinaliza%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/best-wind-1020.webp" alt="Wind banner azul com a palavra Aberto na calçada da The Best Coffee" width="1020" height="1360" loading="lazy" style="object-position:50% 12%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:7">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">08</div><p class="sol-kind">Impressos</p></div>
+              <div>
+                <h3>Impressos e materiais <em>gráficos</em></h3>
+                <p>Panfletos, cartões, sacolas, envelopes e embalagens com a identidade da sua marca.</p>
+                <ul class="tags"><li>Panfletos</li><li>Cartões</li><li>Sacolas</li><li>Embalagens</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#catalogo" data-open-cat="Impressos">Ver itens e códigos <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Quero%20um%20or%C3%A7amento%20de%20impressos." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media"><img src="img/best-grafico-899.webp" alt="Panfletos e cartões da The Best Coffee sobre a mesa" width="899" height="1199" loading="lazy" style="object-position:40% 60%"></div>
+          </div>
+        </article>
+        <article class="sol" style="--i:8">
+          <div class="sol-in fold">
+            <div class="sol-copy">
+              <div><div class="sol-n">09</div><p class="sol-kind">Cards &amp; Key Cards NFC</p></div>
+              <div>
+                <h3>Cards e Key Cards <em>NFC</em></h3>
+                <p>Card NFC e Key Card NFC personalizados com a sua marca. Com um toque do celular, seu cliente abre o Instagram, o WhatsApp ou o site da sua empresa.</p>
+                <ul class="tags"><li>Card NFC</li><li>Key Card NFC</li></ul>
+              </div>
+              <div class="sol-links"><a class="link" href="#nfc">Conhecer o Card NFC <span class="ar"></span></a><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Quero%20um%20or%C3%A7amento%20de%20Card%20NFC." target="_blank" rel="noopener">Pedir orçamento <span class="ar"></span></a></div>
+            </div>
+            <div class="sol-media fit" style="--bgimg:url(../img/sol-cards-nfc.jpg)"><img src="img/sol-cards-nfc.jpg" alt="Card NFC branco de 5 por 9 centímetros e Key Card NFC preto de 5 por 5 centímetros com chaveiro, ambos com 2 milímetros de espessura" width="1536" height="1024" loading="lazy"></div>
+          </div>
+        </article>
       </div>
-
-      <div class="works-head">
-        <h3 data-split>Por segmento</h3>
-        <p data-fade>Toque em uma foto para ver todos os trabalhos daquele segmento.</p>
-      </div>
-      <div class="works" id="masonry">
-        <article class="work" data-r="up" style="--d:0ms">
-          <button type="button" class="work-img fold" data-cap="Neon LED" data-set="neon" data-cursor="Ampliar" aria-label="Ver fotos: Neon LED">
-            <span class="ph"><img src="img/neon.jpg" alt="Letreiro em neon LED nas cores verde-água, vermelho e branco quente" width="1000" height="1333" loading="lazy"></span><span class="plus"></span>
+      <div class="mais" id="trabalhos">
+        <button type="button" class="btn big" id="maisBtn" aria-expanded="false" aria-controls="maisGal">Mais projetos</button>
+        <div class="mais-gal" id="maisGal" hidden>
+          <div class="works-head"><h3>Por segmento</h3><p>Toque em uma foto para ver todos os trabalhos daquele segmento.</p></div>
+          <div class="works"><article class="work" data-r="up" style="--d:0ms">
+          <button type="button" class="work-img fold" data-cap="Fachada em ACM · Go Up" data-fotos="[[&quot;img/goup-604.webp&quot;, &quot;Fachada preta em ACM com o letreiro Go Up aceso&quot;, &quot;Fachada em ACM · Go Up&quot;]]" data-cursor="Ampliar" aria-label="Ver foto: Fachada em ACM">
+            <span class="ph"><img src="img/goup-604.webp" alt="Fachada preta em ACM com o letreiro Go Up aceso" width="604" height="480" loading="lazy" style="object-position:0% 50%"></span><span class="plus"></span>
           </button>
-          <div class="work-meta"><p class="work-cat">Neon LED</p><h3>Neon LED</h3><p>Letreiro em neon LED nas cores verde-água, vermelho e branco quente.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Neon%20LED%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+          <div class="work-meta"><p class="work-cat">Fachada</p><h3>Fachada em ACM</h3><p>Fachada preta em ACM da Go Up, com o letreiro aceso.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Fachada%20em%20ACM%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
         </article>
         <article class="work" data-r="up" style="--d:90ms">
-          <button type="button" class="work-img fold" data-cap="Logo em acrílico" data-set="acrilico" data-cursor="Ampliar" aria-label="Ver fotos: Logo em acrílico">
-            <span class="ph"><img src="img/acrilico-rb.jpg" alt="Logo de escritório de advocacia em acrílico branco e dourado espelhado sobre parede de cimento queimado" width="900" height="1682" loading="lazy"></span><span class="plus"></span>
-          </button>
-          <div class="work-meta"><p class="work-cat">Acrílico</p><h3>Logo em acrílico</h3><p>Logo de escritório de advocacia em acrílico branco e dourado espelhado sobre parede de cimento queimado.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Logo%20em%20acr%C3%ADlico%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
-        </article>
-        <article class="work" data-r="up" style="--d:180ms">
-          <button type="button" class="work-img fold" data-cap="Painel iluminado" data-set="painel" data-cursor="Ampliar" aria-label="Ver fotos: Painel iluminado">
-            <span class="ph"><img src="img/ponte.jpg" alt="Painel de recepção com letras iluminadas em LED azul" width="900" height="1600" loading="lazy"></span><span class="plus"></span>
+          <button type="button" class="work-img fold" data-cap="Painel iluminado · Ponte Capital" data-fotos="[[&quot;img/ponte.jpg&quot;, &quot;Painel de recepção da Ponte Capital com letras iluminadas em LED azul&quot;, &quot;Painel iluminado · Ponte Capital&quot;], [&quot;img/ponte-main.jpg&quot;, &quot;Natanael apresenta o painel iluminado da Ponte Capital&quot;, &quot;Painel iluminado · Ponte Capital&quot;]]" data-cursor="Ampliar" aria-label="Ver fotos: Painel iluminado">
+            <span class="ph"><img src="img/ponte.jpg" alt="Painel de recepção da Ponte Capital com letras iluminadas em LED azul" width="900" height="1600" loading="lazy" style="object-position:50% 50%"></span><span class="plus"></span><span class="count">+1 foto</span>
           </button>
           <div class="work-meta"><p class="work-cat">Painel</p><h3>Painel iluminado</h3><p>Painel de recepção com letras iluminadas em LED azul.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Painel%20iluminado%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Painel%20iluminado%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
         </article>
-        <article class="work" data-r="up" style="--d:270ms">
-          <button type="button" class="work-img fold" data-cap="Windbanner" data-cursor="Ampliar" aria-label="Ver foto: Windbanner">
-            <span class="ph"><img src="img/windbanner.jpg" alt="Windbanner azul escuro com a palavra Aberto em letras brancas, em frente a uma cafeteria" width="900" height="1553" loading="lazy"></span><span class="plus"></span>
+        <article class="work" data-r="up" style="--d:180ms">
+          <button type="button" class="work-img fold" data-cap="Luminoso de parede · The Best Coffee" data-fotos="[[&quot;img/best-dia-694.webp&quot;, &quot;Luminoso circular da The Best Coffee na parede externa&quot;, &quot;Luminoso de parede · The Best Coffee&quot;], [&quot;img/best-noite-694.webp&quot;, &quot;Luminoso circular da The Best Coffee aceso à noite&quot;, &quot;Luminoso de parede · The Best Coffee à noite&quot;]]" data-cursor="Ampliar" aria-label="Ver fotos: Luminoso de parede">
+            <span class="ph"><img src="img/best-dia-694.webp" alt="Luminoso circular da The Best Coffee na parede externa" width="694" height="1200" loading="lazy" style="object-position:92% 10%"></span><span class="plus"></span><span class="count">+1 foto</span>
           </button>
-          <div class="work-meta"><p class="work-cat">Sinalização</p><h3>Windbanner</h3><p>Windbanner azul escuro com a palavra Aberto em letras brancas, em frente a uma cafeteria.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Windbanner%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+          <div class="work-meta"><p class="work-cat">Luminoso</p><h3>Luminoso de parede</h3><p>Luminoso circular da The Best Coffee, visto de longe na parede externa.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Luminoso%20de%20parede%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
         </article>
-        <article class="work" data-r="up" style="--d:360ms">
-          <button type="button" class="work-img fold" data-cap="Cartões de visita" data-set="cartoes" data-cursor="Ampliar" aria-label="Ver fotos: Cartões de visita">
-            <span class="ph"><img src="img/cartoes.jpg" alt="Cartões de visita da Tsu. Design em preto e laranja com QR code do Instagram" width="899" height="1599" loading="lazy"></span><span class="plus"></span>
+        <article class="work" data-r="up" style="--d:0ms">
+          <button type="button" class="work-img fold" data-cap="Neon LED · Saxofonista" data-fotos="[[&quot;img/neon-sax.jpg&quot;, &quot;Neon LED colorido de um saxofonista sobre parede com folhagens&quot;, &quot;Neon LED · Saxofonista&quot;], [&quot;img/neon-astro-768.webp&quot;, &quot;Neon LED de um astronauta sobre um hambúrguer, com a palavra Astro&quot;, &quot;Neon LED · Astro&quot;], [&quot;img/sol-neon-phelipe.jpg&quot;, &quot;Letreiro em neon LED branco com o nome Phelipe Chumbo&quot;, &quot;Neon LED · Phelipe Chumbo&quot;]]" data-cursor="Ampliar" aria-label="Ver fotos: Neon LED">
+            <span class="ph"><img src="img/neon-sax.jpg" alt="Neon LED colorido de um saxofonista sobre parede com folhagens" width="675" height="1200" loading="lazy" style="object-position:50% 50%"></span><span class="plus"></span><span class="count">+2 fotos</span>
+          </button>
+          <div class="work-meta"><p class="work-cat">Neon LED</p><h3>Neon LED</h3><p>Letreiros e desenhos em neon LED, do nome da marca à ilustração.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Neon%20LED%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+        </article>
+        <article class="work" data-r="up" style="--d:90ms">
+          <button type="button" class="work-img fold" data-cap="Logo em acrílico · Ponte Capital" data-fotos="[[&quot;img/sol-acrilico-ponte.jpg&quot;, &quot;Logo Ponte Capital em acrílico branco e azul sobre parede cinza&quot;, &quot;Logo em acrílico · Ponte Capital&quot;], [&quot;img/acrilico-rb-2.jpg&quot;, &quot;Logo Ribeiro Barros vista de frente, na parede de cimento queimado&quot;, &quot;Logo em acrílico · Ribeiro Barros Advocacia&quot;]]" data-cursor="Ampliar" aria-label="Ver fotos: Logo em acrílico">
+            <span class="ph"><img src="img/sol-acrilico-ponte.jpg" alt="Logo Ponte Capital em acrílico branco e azul sobre parede cinza" width="720" height="1280" loading="lazy" style="object-position:50% 50%"></span><span class="plus"></span><span class="count">+1 foto</span>
+          </button>
+          <div class="work-meta"><p class="work-cat">Acrílico</p><h3>Logo em acrílico</h3><p>Logos em acrílico branco, colorido e dourado espelhado, aplicadas na parede.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Logo%20em%20acr%C3%ADlico%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+        </article>
+        <article class="work" data-r="up" style="--d:180ms">
+          <button type="button" class="work-img fold" data-cap="Placa de porta · Acrílico" data-fotos="[[&quot;img/placa-gabinete-1080.webp&quot;, &quot;Placa de porta em acrílico branco e dourado&quot;, &quot;Placa de porta · Acrílico&quot;]]" data-cursor="Ampliar" aria-label="Ver foto: Placa de porta">
+            <span class="ph"><img src="img/placa-gabinete-1080.webp" alt="Placa de porta em acrílico branco e dourado" width="1080" height="810" loading="lazy" style="object-position:32% 50%"></span><span class="plus"></span>
+          </button>
+          <div class="work-meta"><p class="work-cat">Sinalização</p><h3>Placa de porta</h3><p>Placa em acrílico branco e dourado, para identificar salas e gabinetes.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Placa%20de%20porta%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+        </article>
+        <article class="work" data-r="up" style="--d:0ms">
+          <button type="button" class="work-img fold" data-cap="Faixa jateada · Ponte Capital" data-fotos="[[&quot;img/ponte-corredor-720.webp&quot;, &quot;Corredor da Ponte Capital com faixa jateada nas portas de vidro&quot;, &quot;Faixa jateada · Ponte Capital&quot;], [&quot;img/ponte-jateado-720.webp&quot;, &quot;Faixa jateada da Ponte Capital com a logo vazada&quot;, &quot;Faixa jateada · Logo vazada&quot;]]" data-cursor="Ampliar" aria-label="Ver fotos: Faixa jateada">
+            <span class="ph"><img src="img/ponte-corredor-720.webp" alt="Corredor da Ponte Capital com faixa jateada nas portas de vidro" width="720" height="1280" loading="lazy" style="object-position:60% 50%"></span><span class="plus"></span><span class="count">+1 foto</span>
+          </button>
+          <div class="work-meta"><p class="work-cat">Jateado</p><h3>Faixa jateada</h3><p>Faixa em adesivo jateado nas portas e divisórias, com a logo vazada.</p>
+            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Faixa%20jateada%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+        </article>
+        <article class="work" data-r="up" style="--d:90ms">
+          <button type="button" class="work-img fold" data-cap="Cartões de visita · Tsu. Design" data-fotos="[[&quot;img/cartoes.jpg&quot;, &quot;Cartões de visita da Tsu. Design em preto e laranja com QR code do Instagram&quot;, &quot;Cartões de visita · Tsu. Design&quot;]]" data-cursor="Ampliar" aria-label="Ver foto: Cartões de visita">
+            <span class="ph"><img src="img/cartoes.jpg" alt="Cartões de visita da Tsu. Design em preto e laranja com QR code do Instagram" width="899" height="1599" loading="lazy" style="object-position:50% 50%"></span><span class="plus"></span>
           </button>
           <div class="work-meta"><p class="work-cat">Impressos</p><h3>Cartões de visita</h3><p>Cartões de visita da Tsu. Design em preto e laranja com QR code do Instagram.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver fotos <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Cart%C3%B5es%20de%20visita%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Cart%C3%B5es%20de%20visita%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
         </article>
-        <article class="work" data-r="up" style="--d:450ms">
-          <button type="button" class="work-img fold" data-cap="Panfletos e adesivos" data-cursor="Ampliar" aria-label="Ver foto: Panfletos">
-            <span class="ph"><img src="img/panfletos.jpg" alt="Panfletos impressos colados em embalagens de papel kraft" width="1000" height="1333" loading="lazy"></span><span class="plus"></span>
+        <article class="work" data-r="up" style="--d:180ms">
+          <button type="button" class="work-img fold" data-cap="Panfletos" data-fotos="[[&quot;img/panfletos.jpg&quot;, &quot;Panfletos impressos colados em embalagens de papel kraft&quot;, &quot;Panfletos&quot;]]" data-cursor="Ampliar" aria-label="Ver foto: Panfletos">
+            <span class="ph"><img src="img/panfletos.jpg" alt="Panfletos impressos colados em embalagens de papel kraft" width="1000" height="1333" loading="lazy" style="object-position:50% 50%"></span><span class="plus"></span>
           </button>
           <div class="work-meta"><p class="work-cat">Impressos</p><h3>Panfletos</h3><p>Panfletos impressos colados em embalagens de papel kraft.</p>
-            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vi%20o%20trabalho%20de%20Panfletos%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
+            <div class="work-links"><button type="button" class="link" data-open>Ver foto <span class="ar"></span></button><a class="link" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%21%20Vi%20o%20trabalho%20de%20Panfletos%20no%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Quero um assim <span class="ar"></span></a></div></div>
         </article>
+        </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 7 · MÉTODO -->
-  <section class="sec metodo" id="metodo" aria-labelledby="met-title">
-    <div class="wrap">
-      <div class="metodo-head">
-        <p class="eyebrow" data-fade><i></i><b>Nosso método</b> · Projeto + Produção + Instalação</p>
-        <h2 id="met-title" data-split>Projeto, produção e <em>instalação.</em></h2>
-      </div>
-      <ol class="steps" id="steps">
-        <span class="steps-fill" aria-hidden="true"></span>
-        <li class="step"><div class="n" aria-hidden="true">01</div><h3>Projeto</h3><p>Layout e arte final da sua marca</p></li>
-        <li class="step"><div class="n" aria-hidden="true">02</div><h3>Produção</h3><p>Fabricação sob medida</p></li>
-        <li class="step"><div class="n" aria-hidden="true">03</div><h3>Instalação</h3><p>Entrega instalada no local</p></li>
-      </ol>
-      <div class="metodo-cta" data-fade>
-        <p>Conte o que você precisa e o espaço onde vai ficar. A Tsu. Design cuida do projeto, da produção e da instalação.</p>
-        <a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vim%20pelo%20site%20da%20Tsu.%20Design%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8 · CARD NFC -->
+  <!-- 6 · CARD NFC -->
   <section class="sec theme-ember-l nfc" id="nfc" aria-labelledby="nfc-title">
     <div class="wrap">
       <div class="sec-head">
@@ -540,7 +506,7 @@
         <div class="deck-track" data-track tabindex="0" aria-label="Painéis do Card NFC. Arraste para o lado ou use as setas." data-fade>
 
           <!-- painel 1 · apresentação -->
-          <article class="deck-panel" data-item id="nfcPanel0" role="tabpanel" aria-labelledby="nfcTab0">
+          <div class="deck-panel" data-item id="nfcPanel0" role="tabpanel" aria-labelledby="nfcTab0">
             <div class="np-grid">
               <div>
                 <p class="eyebrow" data-pa><i></i><b>Apresentação</b> · Card e Key Card</p>
@@ -562,16 +528,16 @@
                 <figcaption>Card 5 × 9 cm · Key Card 5 × 5 cm · 2 mm</figcaption>
               </figure>
             </div>
-          </article>
+          </div>
 
           <!-- painel 2 · como funciona -->
-          <article class="deck-panel" data-item id="nfcPanel1" role="tabpanel" aria-labelledby="nfcTab1">
+          <div class="deck-panel" data-item id="nfcPanel1" role="tabpanel" aria-labelledby="nfcTab1">
             <div class="np-grid">
               <div>
                 <p class="eyebrow" data-pa><i></i><b>Como funciona</b> · NFC</p>
                 <h3 data-pa>Aproximou, abriu: <em>sua marca</em> na tela do cliente</h3>
                 <p class="lead" data-pa>O celular lê o card, sem aplicativo, e abre o link que você escolher: <strong>Instagram, WhatsApp, site ou catálogo digital</strong>. Fazemos em versão branca ou preta, com a sua marca e a arte desenhada pela Tsu.</p>
-                <div class="specs-wrap" data-pa>
+                <div class="specs-wrap" tabindex="0" role="region" aria-label="Medidas dos cards" data-pa>
                   <table class="specs">
                     <thead><tr><th>Código</th><th>Modelo</th><th>Largura</th><th>Altura</th><th>Espessura</th></tr></thead>
                     <tbody>
@@ -590,10 +556,10 @@
               <div class="ph fold"><img src="img/proposta-crop.jpg" alt="Cards e chaveiros NFC da Tsu. Design ao lado de um celular abrindo o perfil do Instagram" width="1280" height="548" loading="lazy"></div>
               <figcaption>Card e Key Card em uso</figcaption>
             </figure>
-          </article>
+          </div>
 
           <!-- painel 3 · na prática -->
-          <article class="deck-panel" data-item id="nfcPanel2" role="tabpanel" aria-labelledby="nfcTab2">
+          <div class="deck-panel" data-item id="nfcPanel2" role="tabpanel" aria-labelledby="nfcTab2">
             <div class="np-grid np-vid">
               <div class="vcard nfcv-video" data-pa>
                 <div class="vframe" data-cursor="Play">
@@ -613,6 +579,10 @@
                 </div>
               </div>
             </div>
+            <div class="np-grid np-vid np-2" data-pa>
+              <div class="vcard nfcv-video"><div class="vframe" data-cursor="Play"><video controls playsinline preload="none" poster="video/tsu-card-key-card-nfc.jpg" aria-label="Apresentação do Card e Key Card NFC da Tsu. Design"><source src="video/tsu-card-key-card-nfc.mp4" type="video/mp4"></video><span class="shade"></span><button type="button" class="vplay" aria-label="Assistir: Apresentação do Card e Key Card NFC da Tsu. Design"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg></button><span class="vdur">0:30</span></div></div>
+              <div><h3>Card e Key Card, lado a lado</h3><p class="lead">Veja os dois modelos de perto, o cartão e o chaveiro, com a marca da Tsu. Design.</p></div>
+            </div>
             <div class="np-logos" data-pa>
               <p class="eyebrow"><i></i><b>Veja a sua logo</b> · no Card e no Key Card</p>
               <div class="np-row">
@@ -621,13 +591,13 @@
                 <figure style="--ar:.5622"><div class="ph fold"><img src="img/sol-keycard-mao.jpg" alt="Key Card NFC da Tsu. Design preso a um chaveiro, segurado na mão" width="899" height="1599" loading="lazy" style="object-position:50% 62%"></div><figcaption>Key Card no chaveiro</figcaption></figure>
               </div>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 9 · TSU.AÍ -->
+  <!-- 7 · TSU.AÍ -->
   <section class="sec theme-ember tsuai" id="tsu-ai" aria-labelledby="ai-title">
     <div class="wrap">
       <div class="sec-head">
@@ -743,6 +713,42 @@
     </div>
   </section>
 
+  <!-- 8 · MÉTODO -->
+  <section class="sec metodo" id="metodo" aria-labelledby="met-title">
+    <div class="wrap">
+      <div class="metodo-head">
+        <p class="eyebrow" data-fade><i></i><b>Nosso método</b> · Projeto + Produção + Instalação</p>
+        <h2 id="met-title" data-split>Projeto, produção e <em>instalação.</em></h2>
+      </div>
+      <ol class="steps" id="steps">
+        <span class="steps-fill" aria-hidden="true"></span>
+        <li class="step"><div class="n" aria-hidden="true">01</div><h3>Projeto</h3><p>Layout e arte final da sua marca</p></li>
+        <li class="step"><div class="n" aria-hidden="true">02</div><h3>Produção</h3><p>Fabricação sob medida</p></li>
+        <li class="step"><div class="n" aria-hidden="true">03</div><h3>Instalação</h3><p>Entrega instalada no local</p></li>
+      </ol>
+      <div class="metodo-cta" data-fade>
+        <p>Conte o que você precisa e o espaço onde vai ficar. A Tsu. Design cuida do projeto, da produção e da instalação.</p>
+        <a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vim%20pelo%20site%20da%20Tsu.%20Design%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · AVALIAÇÕES NO GOOGLE -->
+  <section class="sec s-google" id="google" aria-labelledby="g-title">
+    <div class="wrap">
+      <div class="g-head">
+        <div><p class="eyebrow" data-fade><i></i><b>Avaliações</b> · clientes no Google</p><h2 id="g-title" data-split>Avaliações no <em>Google</em></h2></div>
+        <a class="g-nota" href="https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7" target="_blank" rel="noopener" data-fade><b>5,0</b><span><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span><small>Nota no Google, conferida em 27/12/2026</small></span></a>
+      </div>
+      <div class="g-cards" data-fade><figure class="gav fold"><figcaption><span class="av" aria-hidden="true">V</span><span><b>Vipaula estética</b><small>Avaliação no Google</small></span></figcaption><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span><blockquote><p>Ótimo trabalho! Atendimento personalizado com muita excelência.Qualidade total! Amei indico d+++++++👏👏🤩</p></blockquote></figure><figure class="gav fold"><figcaption><span class="av" aria-hidden="true">R</span><span><b>Ricardo Brito Martins</b><small>Avaliação no Google</small></span></figcaption><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span><blockquote><p>Tudo que precisei foi 5 estrelas</p></blockquote></figure><figure class="gav fold"><figcaption><span class="av" aria-hidden="true">W</span><span><b>Walter Rodrigues Junior</b><small>Avaliação no Google</small></span></figcaption><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span><blockquote><p>Uma experiência sensacional</p></blockquote></figure><div class="gav gav-so fold"><p>Também deram 5 estrelas</p><ul><li><b>Everson Grimas</b><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span></li><li><b>Daniel Rodrigues</b><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span></li><li><b>Daniel Brito</b><span class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.9l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 18l-6.4 3.5L7 14.4l-5.3-5 7.2-.9z"/></svg></span></li></ul></div></div>
+      <div class="cta-row" data-fade><a class="btn " href="https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7" target="_blank" rel="noopener"><svg class="pin-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 1.8a7.6 7.6 0 0 0-7.6 7.6c0 5.5 7.6 12.8 7.6 12.8s7.6-7.3 7.6-12.8A7.6 7.6 0 0 0 12 1.8Zm0 10.5a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8Z"/></svg>Ver no Google Maps</a><a class="btn ghost" href="https://search.google.com/local/writereview?placeid=ChIJU0KHK-Q67IYRUfJnPASLqio" target="_blank" rel="noopener">Avaliar a Tsu. no Google</a></div>
+      <div class="g-mapa">
+        <div class="mapa" data-fade><svg viewBox="0 0 400 420" role="img" aria-label="Área de atendimento: Goiânia, Aparecida de Goiânia, Senador Canedo, Trindade, Goianira e Anápolis"><polygon points="12,256 66,146 344,16 382,22 394,56 376,124 290,326 200,384 90,384"/><g><circle cx="170" cy="281" r="7"/><text x="184" y="277">Goiânia</text><circle cx="185" cy="352" r="4"/><text x="110" y="374">Aparecida de Goiânia</text><circle cx="262" cy="292" r="4"/><text x="222" y="314">Senador Canedo</text><circle cx="44" cy="257" r="4"/><text x="54" y="248">Trindade</text><circle cx="94" cy="172" r="4"/><text x="105" y="177">Goianira</text><circle cx="350" cy="62" r="4"/><text x="272" y="82">Anápolis</text></g></svg></div>
+        <div class="g-onde"><h3 data-split>Onde atendemos</h3><ul class="cid" data-fade><li>Goiânia</li><li>Aparecida de Goiânia</li><li>Senador Canedo</li><li>Trindade</li><li>Goianira</li><li>Anápolis</li></ul><p data-fade>Segunda a sexta, das 8h às 18h. Vamos até o seu espaço para instalar.</p><a class="link" href="https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7" target="_blank" rel="noopener">Abrir a localização no Google Maps <span class="ar"></span></a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- 10 · CATÁLOGO -->
   <section class="sec theme-ember-l" id="catalogo" aria-labelledby="cat-title">
     <div class="wrap cat-grid">
@@ -760,37 +766,41 @@
           <h3 class="acc-h"><button type="button" class="acc-head" id="ah1" aria-expanded="true" aria-controls="ap1"><span class="acc-n">01</span><span class="acc-t">Card e Key Card</span><span class="acc-c">2 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
           <div class="acc-body" id="ap1" role="region" aria-labelledby="ah1"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="NFC" data-name="Card NFC"><span class="code">NFC</span><span class="nm">Card NFC<small>Cartão com tecnologia NFC personalizado</small></span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="KEYNFC" data-name="Key Card NFC"><span class="code">KEYNFC</span><span class="nm">Key Card NFC<small>Chaveiro com tecnologia NFC personalizado</small></span></a></li></ul></div></div>
         </div>
+        <div class="acc-item" data-cat="Logos iluminadas">
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah2" aria-expanded="false" aria-controls="ap2"><span class="acc-n">02</span><span class="acc-t">Logos iluminadas</span><span class="acc-c">2 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap2" role="region" aria-labelledby="ah2"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="LOG-01" data-name="Logo Iluminada em Aço Galvanizado + LED Samsung"><span class="code">LOG-01</span><span class="nm">Logo Iluminada em Aço Galvanizado + LED Samsung<small>Letra caixa em chapa galvanizada, com Mini LED</small></span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="LOG-02" data-name="Logo Iluminada em PVC Expandido com Retro Iluminação"><span class="code">LOG-02</span><span class="nm">Logo Iluminada em PVC Expandido com Retro Iluminação<small>O mesmo efeito de luz, com letras em PVC</small></span></a></li></ul></div></div>
+        </div>
         <div class="acc-item" data-cat="Neon LED">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah2" aria-expanded="false" aria-controls="ap2"><span class="acc-n">02</span><span class="acc-t">Neon LED</span><span class="acc-c">4 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap2" role="region" aria-labelledby="ah2"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="NEL-01" data-name="Neon LED"><span class="code">NEL-01</span><span class="nm">Neon LED</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="NEL-02" data-name="Neon LED Acrílico"><span class="code">NEL-02</span><span class="nm">Neon LED Acrílico</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="NEL-03" data-name="Neon LED Acrílico Espelhado"><span class="code">NEL-03</span><span class="nm">Neon LED Acrílico Espelhado</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="NEL-04" data-name="Neon LED Recorte Especial"><span class="code">NEL-04</span><span class="nm">Neon LED Recorte Especial</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah3" aria-expanded="false" aria-controls="ap3"><span class="acc-n">03</span><span class="acc-t">Neon LED</span><span class="acc-c">4 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap3" role="region" aria-labelledby="ah3"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="NEL-01" data-name="Neon LED"><span class="code">NEL-01</span><span class="nm">Neon LED</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="NEL-02" data-name="Neon LED Acrílico"><span class="code">NEL-02</span><span class="nm">Neon LED Acrílico</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="NEL-03" data-name="Neon LED Acrílico Espelhado"><span class="code">NEL-03</span><span class="nm">Neon LED Acrílico Espelhado</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="NEL-04" data-name="Neon LED Recorte Especial"><span class="code">NEL-04</span><span class="nm">Neon LED Recorte Especial</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Acrílico">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah3" aria-expanded="false" aria-controls="ap3"><span class="acc-n">03</span><span class="acc-t">Acrílico</span><span class="acc-c">7 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap3" role="region" aria-labelledby="ah3"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="ACR-01" data-name="Acrílico Logo"><span class="code">ACR-01</span><span class="nm">Acrílico Logo</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="ACR-02" data-name="Acrílico Letreiro"><span class="code">ACR-02</span><span class="nm">Acrílico Letreiro</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="ACR-03" data-name="Acrílico Logo + Letreiro"><span class="code">ACR-03</span><span class="nm">Acrílico Logo + Letreiro</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ACR-04" data-name="Acrílico Espelhado"><span class="code">ACR-04</span><span class="nm">Acrílico Espelhado</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="ACR-05" data-name="Acrílico com Relevo"><span class="code">ACR-05</span><span class="nm">Acrílico com Relevo</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="ACR-06" data-name="Placa de Acrílico"><span class="code">ACR-06</span><span class="nm">Placa de Acrílico</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="ACR-07" data-name="Acrílico com Espaçador"><span class="code">ACR-07</span><span class="nm">Acrílico com Espaçador</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah4" aria-expanded="false" aria-controls="ap4"><span class="acc-n">04</span><span class="acc-t">Acrílico</span><span class="acc-c">7 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap4" role="region" aria-labelledby="ah4"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="ACR-01" data-name="Acrílico Logo"><span class="code">ACR-01</span><span class="nm">Acrílico Logo</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="ACR-02" data-name="Acrílico Letreiro"><span class="code">ACR-02</span><span class="nm">Acrílico Letreiro</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="ACR-03" data-name="Acrílico Logo + Letreiro"><span class="code">ACR-03</span><span class="nm">Acrílico Logo + Letreiro</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ACR-04" data-name="Acrílico Espelhado"><span class="code">ACR-04</span><span class="nm">Acrílico Espelhado</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="ACR-05" data-name="Acrílico com Relevo"><span class="code">ACR-05</span><span class="nm">Acrílico com Relevo</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="ACR-06" data-name="Placa de Acrílico"><span class="code">ACR-06</span><span class="nm">Placa de Acrílico</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="ACR-07" data-name="Acrílico com Espaçador"><span class="code">ACR-07</span><span class="nm">Acrílico com Espaçador</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Fachadas">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah4" aria-expanded="false" aria-controls="ap4"><span class="acc-n">04</span><span class="acc-t">Fachadas</span><span class="acc-c">8 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap4" role="region" aria-labelledby="ah4"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="FAC-01" data-name="Fachada ACM"><span class="code">FAC-01</span><span class="nm">Fachada ACM</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="FAC-02" data-name="Fachada ACM + Acrílico"><span class="code">FAC-02</span><span class="nm">Fachada ACM + Acrílico</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="FAC-03" data-name="Fachada ACM + Letreiro Retro Iluminado"><span class="code">FAC-03</span><span class="nm">Fachada ACM + Letreiro Retro Iluminado</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="FAC-04" data-name="Fachada PVC Expandido"><span class="code">FAC-04</span><span class="nm">Fachada PVC Expandido</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="FAC-05" data-name="Fachada PVC Expandido com Retro Iluminação"><span class="code">FAC-05</span><span class="nm">Fachada PVC Expandido com Retro Iluminação</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="FAC-06" data-name="Reforma/Revitalização"><span class="code">FAC-06</span><span class="nm">Reforma/Revitalização</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="FAC-07" data-name="Fachada Lona"><span class="code">FAC-07</span><span class="nm">Fachada Lona</span></a></li><li><a class="item" style="--k:7" href="#contato" data-code="FAC-08" data-name="Fachada Lona + Ilhós"><span class="code">FAC-08</span><span class="nm">Fachada Lona + Ilhós</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah5" aria-expanded="false" aria-controls="ap5"><span class="acc-n">05</span><span class="acc-t">Fachadas</span><span class="acc-c">8 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap5" role="region" aria-labelledby="ah5"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="FAC-01" data-name="Fachada ACM"><span class="code">FAC-01</span><span class="nm">Fachada ACM</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="FAC-02" data-name="Fachada ACM + Acrílico"><span class="code">FAC-02</span><span class="nm">Fachada ACM + Acrílico</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="FAC-03" data-name="Fachada ACM + Letreiro Retro Iluminado"><span class="code">FAC-03</span><span class="nm">Fachada ACM + Letreiro Retro Iluminado</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="FAC-04" data-name="Fachada PVC Expandido"><span class="code">FAC-04</span><span class="nm">Fachada PVC Expandido</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="FAC-05" data-name="Fachada PVC Expandido com Retro Iluminação"><span class="code">FAC-05</span><span class="nm">Fachada PVC Expandido com Retro Iluminação</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="FAC-06" data-name="Reforma/Revitalização"><span class="code">FAC-06</span><span class="nm">Reforma/Revitalização</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="FAC-07" data-name="Fachada Lona"><span class="code">FAC-07</span><span class="nm">Fachada Lona</span></a></li><li><a class="item" style="--k:7" href="#contato" data-code="FAC-08" data-name="Fachada Lona + Ilhós"><span class="code">FAC-08</span><span class="nm">Fachada Lona + Ilhós</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Impressos">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah5" aria-expanded="false" aria-controls="ap5"><span class="acc-n">05</span><span class="acc-t">Impressos</span><span class="acc-c">14 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap5" role="region" aria-labelledby="ah5"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="PAS-01" data-name="Pasta 300g Fosca"><span class="code">PAS-01</span><span class="nm">Pasta 300g Fosca</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="PAS-02" data-name="Pasta 300g Brilho"><span class="code">PAS-02</span><span class="nm">Pasta 300g Brilho</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="PAS-03" data-name="Pasta BOPP + Verniz"><span class="code">PAS-03</span><span class="nm">Pasta BOPP + Verniz</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ENV-01" data-name="Envelope Comercial"><span class="code">ENV-01</span><span class="nm">Envelope Comercial</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="PAN-01" data-name="Panfleto 4x0"><span class="code">PAN-01</span><span class="nm">Panfleto 4x0</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="PAN-02" data-name="Panfleto 4x1"><span class="code">PAN-02</span><span class="nm">Panfleto 4x1</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="PAN-03" data-name="Panfleto 4x4"><span class="code">PAN-03</span><span class="nm">Panfleto 4x4</span></a></li><li><a class="item" style="--k:7" href="#contato" data-code="CAR-01" data-name="Cartão 4x1 + Verniz 30%"><span class="code">CAR-01</span><span class="nm">Cartão 4x1 + Verniz 30%</span></a></li><li><a class="item" style="--k:8" href="#contato" data-code="CAR-02" data-name="Cartão 4x4 + Verniz 30%"><span class="code">CAR-02</span><span class="nm">Cartão 4x4 + Verniz 30%</span></a></li><li><a class="item" style="--k:9" href="#contato" data-code="CAR-03" data-name="Cartão BOPP + Verniz 30%"><span class="code">CAR-03</span><span class="nm">Cartão BOPP + Verniz 30%</span></a></li><li><a class="item" style="--k:10" href="#contato" data-code="PPL-01" data-name="Papel Timbrado"><span class="code">PPL-01</span><span class="nm">Papel Timbrado</span></a></li><li><a class="item" style="--k:11" href="#contato" data-code="IMP-01" data-name="Impressão Couchê 300g Personalizada"><span class="code">IMP-01</span><span class="nm">Impressão Couchê 300g Personalizada</span></a></li><li><a class="item" style="--k:12" href="#contato" data-code="BAG-01" data-name="Sacolas ECOBAG"><span class="code">BAG-01</span><span class="nm">Sacolas ECOBAG</span></a></li><li><a class="item" style="--k:13" href="#contato" data-code="BAG-02" data-name="Sacolas Plástico - Silk"><span class="code">BAG-02</span><span class="nm">Sacolas Plástico - Silk</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah6" aria-expanded="false" aria-controls="ap6"><span class="acc-n">06</span><span class="acc-t">Impressos</span><span class="acc-c">14 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap6" role="region" aria-labelledby="ah6"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="PAS-01" data-name="Pasta 300g Fosca"><span class="code">PAS-01</span><span class="nm">Pasta 300g Fosca</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="PAS-02" data-name="Pasta 300g Brilho"><span class="code">PAS-02</span><span class="nm">Pasta 300g Brilho</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="PAS-03" data-name="Pasta BOPP + Verniz"><span class="code">PAS-03</span><span class="nm">Pasta BOPP + Verniz</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ENV-01" data-name="Envelope Comercial"><span class="code">ENV-01</span><span class="nm">Envelope Comercial</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="PAN-01" data-name="Panfleto 4x0"><span class="code">PAN-01</span><span class="nm">Panfleto 4x0</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="PAN-02" data-name="Panfleto 4x1"><span class="code">PAN-02</span><span class="nm">Panfleto 4x1</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="PAN-03" data-name="Panfleto 4x4"><span class="code">PAN-03</span><span class="nm">Panfleto 4x4</span></a></li><li><a class="item" style="--k:7" href="#contato" data-code="CAR-01" data-name="Cartão 4x1 + Verniz 30%"><span class="code">CAR-01</span><span class="nm">Cartão 4x1 + Verniz 30%</span></a></li><li><a class="item" style="--k:8" href="#contato" data-code="CAR-02" data-name="Cartão 4x4 + Verniz 30%"><span class="code">CAR-02</span><span class="nm">Cartão 4x4 + Verniz 30%</span></a></li><li><a class="item" style="--k:9" href="#contato" data-code="CAR-03" data-name="Cartão BOPP + Verniz 30%"><span class="code">CAR-03</span><span class="nm">Cartão BOPP + Verniz 30%</span></a></li><li><a class="item" style="--k:10" href="#contato" data-code="PPL-01" data-name="Papel Timbrado"><span class="code">PPL-01</span><span class="nm">Papel Timbrado</span></a></li><li><a class="item" style="--k:11" href="#contato" data-code="IMP-01" data-name="Impressão Couchê 300g Personalizada"><span class="code">IMP-01</span><span class="nm">Impressão Couchê 300g Personalizada</span></a></li><li><a class="item" style="--k:12" href="#contato" data-code="BAG-01" data-name="Sacolas ECOBAG"><span class="code">BAG-01</span><span class="nm">Sacolas ECOBAG</span></a></li><li><a class="item" style="--k:13" href="#contato" data-code="BAG-02" data-name="Sacolas Plástico - Silk"><span class="code">BAG-02</span><span class="nm">Sacolas Plástico - Silk</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Adesivos">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah6" aria-expanded="false" aria-controls="ap6"><span class="acc-n">06</span><span class="acc-t">Adesivos</span><span class="acc-c">6 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap6" role="region" aria-labelledby="ah6"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="ADS-01" data-name="Adesivo Recorte"><span class="code">ADS-01</span><span class="nm">Adesivo Recorte</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="ADS-02" data-name="Adesivo Impressão"><span class="code">ADS-02</span><span class="nm">Adesivo Impressão</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="ADS-03" data-name="Adesivo Transparente"><span class="code">ADS-03</span><span class="nm">Adesivo Transparente</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ADS-04" data-name="Adesivo de Vitrine"><span class="code">ADS-04</span><span class="nm">Adesivo de Vitrine</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="ADS-05" data-name="Adesivo Perfurado"><span class="code">ADS-05</span><span class="nm">Adesivo Perfurado</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="ADS-06" data-name="Adesivo de Parede"><span class="code">ADS-06</span><span class="nm">Adesivo de Parede</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah7" aria-expanded="false" aria-controls="ap7"><span class="acc-n">07</span><span class="acc-t">Adesivos</span><span class="acc-c">6 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap7" role="region" aria-labelledby="ah7"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="ADS-01" data-name="Adesivo Recorte"><span class="code">ADS-01</span><span class="nm">Adesivo Recorte</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="ADS-02" data-name="Adesivo Impressão"><span class="code">ADS-02</span><span class="nm">Adesivo Impressão</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="ADS-03" data-name="Adesivo Transparente"><span class="code">ADS-03</span><span class="nm">Adesivo Transparente</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="ADS-04" data-name="Adesivo de Vitrine"><span class="code">ADS-04</span><span class="nm">Adesivo de Vitrine</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="ADS-05" data-name="Adesivo Perfurado"><span class="code">ADS-05</span><span class="nm">Adesivo Perfurado</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="ADS-06" data-name="Adesivo de Parede"><span class="code">ADS-06</span><span class="nm">Adesivo de Parede</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Banners e sinalização">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah7" aria-expanded="false" aria-controls="ap7"><span class="acc-n">07</span><span class="acc-t">Banners e sinalização</span><span class="acc-c">6 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap7" role="region" aria-labelledby="ah7"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="BAN-01" data-name="Banner"><span class="code">BAN-01</span><span class="nm">Banner</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="BAN-02" data-name="Wind Banner"><span class="code">BAN-02</span><span class="nm">Wind Banner</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="BAN-03" data-name="Faixa"><span class="code">BAN-03</span><span class="nm">Faixa</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="SIN-01" data-name="Sinalização Interna"><span class="code">SIN-01</span><span class="nm">Sinalização Interna</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="SIN-02" data-name="Sinalização Externa"><span class="code">SIN-02</span><span class="nm">Sinalização Externa</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="SIN-03" data-name="Placa de Sinalização"><span class="code">SIN-03</span><span class="nm">Placa de Sinalização</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah8" aria-expanded="false" aria-controls="ap8"><span class="acc-n">08</span><span class="acc-t">Banners e sinalização</span><span class="acc-c">6 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap8" role="region" aria-labelledby="ah8"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="BAN-01" data-name="Banner"><span class="code">BAN-01</span><span class="nm">Banner</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="BAN-02" data-name="Wind Banner"><span class="code">BAN-02</span><span class="nm">Wind Banner</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="BAN-03" data-name="Faixa"><span class="code">BAN-03</span><span class="nm">Faixa</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="SIN-01" data-name="Sinalização Interna"><span class="code">SIN-01</span><span class="nm">Sinalização Interna</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="SIN-02" data-name="Sinalização Externa"><span class="code">SIN-02</span><span class="nm">Sinalização Externa</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="SIN-03" data-name="Placa de Sinalização"><span class="code">SIN-03</span><span class="nm">Placa de Sinalização</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Digital">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah8" aria-expanded="false" aria-controls="ap8"><span class="acc-n">08</span><span class="acc-t">Digital</span><span class="acc-c">7 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap8" role="region" aria-labelledby="ah8"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="DIG-01" data-name="Cartão Virtual"><span class="code">DIG-01</span><span class="nm">Cartão Virtual</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="DIG-02" data-name="Cartão Virtual com Links"><span class="code">DIG-02</span><span class="nm">Cartão Virtual com Links</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="DIG-03" data-name="PDF Interativo"><span class="code">DIG-03</span><span class="nm">PDF Interativo</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="DIG-04" data-name="Catálogo Digital"><span class="code">DIG-04</span><span class="nm">Catálogo Digital</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="DIG-05" data-name="Arte para Apresentação"><span class="code">DIG-05</span><span class="nm">Arte para Apresentação</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="DIG-06" data-name="Arte para Corte"><span class="code">DIG-06</span><span class="nm">Arte para Corte</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="DIG-07" data-name="Arte"><span class="code">DIG-07</span><span class="nm">Arte</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah9" aria-expanded="false" aria-controls="ap9"><span class="acc-n">09</span><span class="acc-t">Digital</span><span class="acc-c">7 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap9" role="region" aria-labelledby="ah9"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="DIG-01" data-name="Cartão Virtual"><span class="code">DIG-01</span><span class="nm">Cartão Virtual</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="DIG-02" data-name="Cartão Virtual com Links"><span class="code">DIG-02</span><span class="nm">Cartão Virtual com Links</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="DIG-03" data-name="PDF Interativo"><span class="code">DIG-03</span><span class="nm">PDF Interativo</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="DIG-04" data-name="Catálogo Digital"><span class="code">DIG-04</span><span class="nm">Catálogo Digital</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="DIG-05" data-name="Arte para Apresentação"><span class="code">DIG-05</span><span class="nm">Arte para Apresentação</span></a></li><li><a class="item" style="--k:5" href="#contato" data-code="DIG-06" data-name="Arte para Corte"><span class="code">DIG-06</span><span class="nm">Arte para Corte</span></a></li><li><a class="item" style="--k:6" href="#contato" data-code="DIG-07" data-name="Arte"><span class="code">DIG-07</span><span class="nm">Arte</span></a></li></ul></div></div>
         </div>
         <div class="acc-item" data-cat="Luminosos">
-          <h3 class="acc-h"><button type="button" class="acc-head" id="ah9" aria-expanded="false" aria-controls="ap9"><span class="acc-n">09</span><span class="acc-t">Luminosos</span><span class="acc-c">5 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
-          <div class="acc-body" id="ap9" role="region" aria-labelledby="ah9"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="LUM-01" data-name="Luminoso Circular de Parede"><span class="code">LUM-01</span><span class="nm">Luminoso Circular de Parede</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="LUM-02" data-name="Luminoso Circular de Parede + Adesivo"><span class="code">LUM-02</span><span class="nm">Luminoso Circular de Parede + Adesivo</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="LUM-03" data-name="Luminoso Circular de Parede + Acrílico"><span class="code">LUM-03</span><span class="nm">Luminoso Circular de Parede + Acrílico</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="LUM-04" data-name="Luminoso Circular de Parede + Adesivo + Iluminação"><span class="code">LUM-04</span><span class="nm">Luminoso Circular de Parede + Adesivo + Iluminação</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="LUM-05" data-name="Luminoso Circular de Parede + Acrílico + Iluminação"><span class="code">LUM-05</span><span class="nm">Luminoso Circular de Parede + Acrílico + Iluminação</span></a></li></ul></div></div>
+          <h3 class="acc-h"><button type="button" class="acc-head" id="ah10" aria-expanded="false" aria-controls="ap10"><span class="acc-n">10</span><span class="acc-t">Luminosos</span><span class="acc-c">5 itens</span><span class="acc-i" aria-hidden="true"></span></button></h3>
+          <div class="acc-body" id="ap10" role="region" aria-labelledby="ah10"><div><ul><li><a class="item" style="--k:0" href="#contato" data-code="LUM-01" data-name="Luminoso Circular de Parede"><span class="code">LUM-01</span><span class="nm">Luminoso Circular de Parede</span></a></li><li><a class="item" style="--k:1" href="#contato" data-code="LUM-02" data-name="Luminoso Circular de Parede + Adesivo"><span class="code">LUM-02</span><span class="nm">Luminoso Circular de Parede + Adesivo</span></a></li><li><a class="item" style="--k:2" href="#contato" data-code="LUM-03" data-name="Luminoso Circular de Parede + Acrílico"><span class="code">LUM-03</span><span class="nm">Luminoso Circular de Parede + Acrílico</span></a></li><li><a class="item" style="--k:3" href="#contato" data-code="LUM-04" data-name="Luminoso Circular de Parede + Adesivo + Iluminação"><span class="code">LUM-04</span><span class="nm">Luminoso Circular de Parede + Adesivo + Iluminação</span></a></li><li><a class="item" style="--k:4" href="#contato" data-code="LUM-05" data-name="Luminoso Circular de Parede + Acrílico + Iluminação"><span class="code">LUM-05</span><span class="nm">Luminoso Circular de Parede + Acrílico + Iluminação</span></a></li></ul></div></div>
         </div>
       </div>
     </div>
@@ -798,6 +808,7 @@
 
   <div class="marquee dark rev" data-speed="-1" aria-hidden="true"><div class="mq-track"><div class="mq-set"><span>Projeto</span><i></i><span>Produção</span><i></i><span>Instalação</span><i></i><span>Goiânia e região</span><i></i><span>Orçamento sem compromisso</span><i></i><span>Projeto</span><i></i><span>Produção</span><i></i><span>Instalação</span><i></i><span>Goiânia e região</span><i></i><span>Orçamento sem compromisso</span><i></i></div><div class="mq-set"><span>Projeto</span><i></i><span>Produção</span><i></i><span>Instalação</span><i></i><span>Goiânia e região</span><i></i><span>Orçamento sem compromisso</span><i></i><span>Projeto</span><i></i><span>Produção</span><i></i><span>Instalação</span><i></i><span>Goiânia e região</span><i></i><span>Orçamento sem compromisso</span><i></i></div></div></div>
 
+  
   <!-- 11 · CONTATO -->
   <section class="sec contato" id="contato" aria-labelledby="contato-title">
     <svg class="facets" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
@@ -817,7 +828,7 @@
           </div>
           <dl data-fade>
             <div><dt>Atendimento</dt><dd>Natanael Ricardo</dd></div>
-            <div><dt>WhatsApp comercial</dt><dd id="zapTxt">(62) 99220-6897</dd><button type="button" class="copy" id="copyZap">Copiar número</button></div>
+            <div><dt>WhatsApp comercial</dt><dd><span id="zapTxt">(62) 99220-6897</span><br><button type="button" class="copy" id="copyZap">Copiar número</button></dd></div>
             <div><dt>Instagram</dt><dd>@tsu.design.oficial</dd></div>
             <div><dt>Onde</dt><dd>Goiânia e região</dd></div>
           </dl>
@@ -860,6 +871,50 @@
       </div>
     </div>
   </section>
+<!-- 12 · QUEM SOMOS -->
+  <section class="sec theme-ember qs" id="quem-somos" aria-labelledby="qs-title">
+    <svg class="facets" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <polygon class="fc" points="1200,0 1200,360 840,0" fill="#7d0a0f" opacity=".3"/>
+      <polygon class="fc" points="0,800 0,520 300,800" fill="#a10c12" opacity=".18"/>
+    </svg>
+    <div class="wrap">
+      <div class="qs-head">
+        <p class="eyebrow" data-fade><i></i><b>Quem somos</b> · Tsu. Design</p>
+        <h2 id="qs-title" data-split>Quem está por trás da <em>Tsu. Design</em></h2>
+        <p class="lead qs-story" data-fade>Somos cristãos e casados desde maio de 2026. Fundamos a Tsu. Design em maio de 2026 como projeto nosso, unindo nossas experiências para começar nossa vida de casados construindo algo juntos.</p>
+      </div>
+
+      <div class="qs-stage">
+        <article class="qs-person nat" data-r="left">
+          <div class="qs-fl"><figure class="fold"><img src="img/quem-natanael.jpg" alt="Natanael Ricardo Brito, CEO e fundador da Tsu. Design" width="820" height="820" loading="lazy"></figure></div>
+          <p class="qs-role">CEO e fundador</p>
+          <h3>Natanael Ricardo Brito</h3>
+          <p>Trabalho com design gráfico desde 2017/2018 e com comunicação visual há mais de 3 anos. Na Tsu, cuido da direção criativa, projeto, produção e instalação: fachadas, acrílico, neon, adesivos e Card NFC, do desenho à entrega instalada.</p>
+        </article>
+
+        <figure class="qs-main fold">
+          <span class="ph"><img src="img/quem-casamento.jpg" alt="Natanael e Eliade, fundadores da Tsu. Design, abraçados em frente a uma capela, ela de vestido de noiva e véu, ele de terno preto" width="1000" height="1500" loading="lazy"></span>
+          <figcaption>Natanael e Eliade · fundadores</figcaption>
+        </figure>
+
+        <article class="qs-person eli" data-r="right">
+          <div class="qs-fl"><figure class="fold"><img src="img/quem-eliade.jpg" alt="Eliade Brito, fundadora da Tsu. Design e responsável pelo marketing" width="820" height="820" loading="lazy"></figure></div>
+          <p class="qs-role">Fundadora e marketing</p>
+          <h3>Eliade Brito</h3>
+          <p>Trabalho com marketing há 9 anos, com passagem por grandes empresas de Goiânia. Na Tsu, cuido da estratégia de marketing, organização dos vídeos e da forma como a marca se apresenta e vende.</p>
+        </article>
+      </div>
+
+      <div class="qs-together fold" data-fade>
+        <b>Juntos: <em>design + marketing.</em></b>
+        <p>Não entregamos só arte bonita: entregamos comunicação visual pensada para vender, com projeto, produção e instalação.</p>
+      </div>
+      <div class="cta-row qs-cta" data-fade>
+        <a class="btn" href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael%20e%20Eliade%21%20Vi%20a%20p%C3%A1gina%20Quem%20somos%20no%20site%20da%20Tsu.%20Design%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Conversar com a gente</a>
+        <a class="btn ghost" href="#solucoes">Ver o que fazemos</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
@@ -870,20 +925,24 @@
         <p class="foot-sum">Comunicação visual · Goiânia e região. Projeto, produção e instalação.</p>
       </div>
       <nav aria-label="Rodapé">
-        <h6>Navegar</h6>
-        <ul><li><a href="#quem-somos">Quem somos</a></li><li><a href="#solucoes">Soluções</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#case-ponte">Case Ponte Capital</a></li><li><a href="#trabalhos">Trabalhos</a></li><li><a href="#nfc">Card NFC</a></li><li><a href="#tsu-ai">Tsu.Aí</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#contato">Orçamento</a></li></ul>
+        <p class="ft">Navegar</p>
+        <ul><li><a href="#projeto">Projeto completo</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#case-ponte">Case Ponte Capital</a></li><li><a href="#solucoes">Soluções</a></li><li><a href="#nfc">Card NFC</a></li><li><a href="#tsu-ai">Tsu.Aí</a></li><li><a href="#google">Avaliações</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#contato">Orçamento</a></li><li><a href="#quem-somos">Quem somos</a></li></ul>
       </nav>
       <div>
-        <h6>Soluções</h6>
-        <ul><li><a href="#solucoes">Fachadas e sinalização</a></li><li><a href="#solucoes">Logo e letreiro em acrílico</a></li><li><a href="#solucoes">Neon LED e luminosos</a></li><li><a href="#solucoes">Plotagem e adesivação</a></li><li><a href="#catalogo">Impressos e materiais gráficos</a></li><li><a href="#nfc">Card e Key Card NFC</a></li></ul>
+        <p class="ft">Soluções</p>
+        <ul><li><a href="#solucoes">Fachadas e letreiros</a></li><li><a href="#solucoes">Wind banners e sinalização</a></li><li><a href="#solucoes">Logo e letreiro em acrílico</a></li><li><a href="#solucoes">Neon LED e luminosos</a></li><li><a href="#solucoes">Vidros jateados e plotagem</a></li><li><a href="#catalogo">Impressos e materiais gráficos</a></li><li><a href="#nfc">Card e Key Card NFC</a></li></ul>
       </div>
       <div>
-        <h6>Contato</h6>
+        <p class="ft">Contato</p>
         <ul><li>Natanael Ricardo</li><li><a href="https://wa.me/5562992206897?text=Ol%C3%A1%2C%20Natanael!%20Vim%20pelo%20site%20da%20Tsu.%20Design%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">(62) 99220-6897</a></li><li><a href="https://www.instagram.com/tsu.design.oficial/" target="_blank" rel="noopener">@tsu.design.oficial</a></li><li>Goiânia e região</li></ul>
+      </div>
+      <div>
+        <p class="ft">Atendimento</p>
+        <ul><li>Segunda a sexta, 8h às 18h</li><li>Goiânia, Aparecida de Goiânia, Senador Canedo, Trindade, Goianira e Anápolis</li><li><a href="https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7" target="_blank" rel="noopener">Ver no Google Maps</a></li></ul>
       </div>
     </div>
     <div class="foot-bar">
-      <span>© 2026 Tsu. Design</span>
+      <span>© 2027 Tsu. Design</span>
       <button type="button" class="mtog" id="mtog" aria-pressed="true">Animações: ligadas</button>
     </div>
   </div>
@@ -897,7 +956,11 @@
   <p id="lbcap"></p>
 </div>
 
-<div class="fabs" id="fabs">
+<aside class="fabs" id="fabs" aria-label="Contato rápido">
+  <a class="fab gm" href="https://maps.app.goo.gl/Bo9njkuVwUH2zqWw7" target="_blank" rel="noopener" aria-label="Abrir a Tsu. Design no Google Maps">
+    <span class="fab-label">Ver no Google Maps</span>
+    <span class="fab-ico"><svg class="pin-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 1.8a7.6 7.6 0 0 0-7.6 7.6c0 5.5 7.6 12.8 7.6 12.8s7.6-7.3 7.6-12.8A7.6 7.6 0 0 0 12 1.8Zm0 10.5a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8Z"/></svg></span>
+  </a>
   <a class="fab ig" href="https://www.instagram.com/tsu.design.oficial/" target="_blank" rel="noopener" aria-label="Abrir o Instagram da Tsu. Design">
     <span class="fab-label">Siga no Instagram</span>
     <span class="fab-ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#fff" stroke="none"/></svg></span>
@@ -906,18 +969,18 @@
     <span class="fab-label">Fale no WhatsApp</span>
     <span class="fab-ico"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.5 28.5l6.4-1.7A12.5 12.5 0 1 0 16 3.5z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><g transform="translate(8.2 8.2) scale(.65)"><path fill="#fff" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></g></svg></span>
   </a>
-</div>
+</aside>
 
 <div class="cur" id="cur" aria-hidden="true"><div class="cur-ring" id="curRing"><span id="curTxt"></span></div><div class="cur-dot" id="curDot"></div></div>
 
 <script src="vendor/three.min.js" defer></script>
 <script src="js/card3d.js" defer></script>
-<script src="js/ui.js" defer></script>
+<script src="js/ui.js?v=4" defer></script>
 <script src="js/deck.js" defer></script>
 <script src="js/logo-mockup.js" defer></script>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="vendor/lenis.min.js" defer></script>
-<script src="js/motion.js" defer></script>
+<script src="js/motion.js?v=4" defer></script>
 </body>
 </html>

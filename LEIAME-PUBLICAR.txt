@@ -1,4 +1,4 @@
-Tsu. Design · site unificado v3.1
+Tsu. Design · site final v4
 
 COMO PUBLICAR (GitHub Pages)
 1. Descompacte o zip.
@@ -18,3 +18,11 @@ O QUE MUDOU DA v3 PARA A v3.1
 - Logo do topo e do rodape com fundo transparente (some a caixa preta no celular).
 - Botoes flutuantes nao cobrem mais "Goiania e regiao" no topo, no computador.
 - Botao do catalogo: "Ver o catalogo completo (PDF)".
+
+O QUE MUDOU DA v3.1 PARA A v4 (28/12/2026)
+- Nova ordem: capa, do projeto a instalacao (foto e video), depoimentos, case, solucoes, Card NFC, Tsu.Ai, metodo, avaliacoes do Google com mapa, catalogo, contato, quem somos.
+- Solucoes e Trabalhos viraram uma secao so, com as fotos de cada segmento.
+- Catalogo com 61 itens (entraram LOG-01 e LOG-02).
+- Bolinha do Google Maps, rodape com Atendimento e ano de 2027.
+- Abertura: contagem de 0 a 100 em 2 segundos.
+- Fontes dentro do proprio site (pasta fonts).

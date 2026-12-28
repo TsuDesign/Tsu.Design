@@ -46,33 +46,9 @@ var WHATSAPP = "5562992206897";
   });
 
   /* ---------- trabalhos: galeria ampliada ---------- */
-  var SETS = {
-    neon: [
-      ["img/neon-sax.jpg", "Neon LED colorido em formato de saxofonista sobre parede com folhagens", "Neon LED · Saxofonista"],
-      ["img/neon-phelipe.jpg", "Letreiro em neon LED branco com o nome Phelipe Chumbo", "Neon LED · Letreiro"]
-    ],
-    acrilico: [
-      ["img/acrilico-rb-2.jpg", "Logo Ribeiro Barros Advocacia em acrílico dourado espelhado e branco na parede de cimento queimado", "Logo em acrílico · Ribeiro Barros"],
-      ["img/acrilico-ponte.jpg", "Logo Ponte Capital em acrílico branco e azul aplicado na parede da sala de reunião", "Logo em acrílico · Ponte Capital"]
-    ],
-    painel: [
-      ["img/ponte-2.jpg", "Painel Ponte Capital com letras retroiluminadas em LED azul na recepção", "Painel iluminado · Ponte Capital"]
-    ],
-    cartoes: [
-      ["img/nfc-mockup.jpg", "Cards NFC da Tsu. Design de 5 x 9 cm com 2 mm de espessura, conectando a um celular", "Card NFC · Tsu. Design"]
-    ]
-  };
-  var lb = $("lb"), limg = $("lbimg"), lcap = $("lbcap"), lprev = $("lbprev"), lnext = $("lbnext"), galerias = [$("trabalhos"), $("case-ponte")].filter(Boolean);
+  var SETS = {};
+  var lb = $("lb"), limg = $("lbimg"), lcap = $("lbcap"), lprev = $("lbprev"), lnext = $("lbnext"), galerias = [$("solucoes"), $("case-ponte")].filter(Boolean);
   var list = [], idx = 0, opener = null;
-  $$("#trabalhos [data-cap], #case-ponte [data-cap]").forEach(function (b) {
-    var extra = SETS[b.getAttribute("data-set")];
-    if (extra && extra.length) {
-      var tag = document.createElement("span");
-      tag.className = "count"; tag.textContent = "+" + extra.length + (extra.length > 1 ? " fotos" : " foto");
-      b.appendChild(tag);
-      extra.forEach(function (f) { var p = new Image(); p.decoding = "async"; b.addEventListener("pointerenter", function () { p.src = f[0]; }, { once: true }); });
-    }
-  });
   function show(i) {
     idx = (i + list.length) % list.length;
     var f = list[idx];
@@ -85,14 +61,14 @@ var WHATSAPP = "5562992206897";
   galerias.forEach(function (g) {
     g.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-cap]"); if (!b) return;
-      var im = b.querySelector("img"), c = b.getAttribute("data-cap") || "";
-      list = [[b.getAttribute("data-full") || im.getAttribute("src"), im.alt, c]].concat(SETS[b.getAttribute("data-set")] || []);
-      opener = b; lb.hidden = false; window.tsuLock(true); show(0);
+      
+      // todas as fotos do mesmo grupo: o segmento (soluções) ou o case inteiro
+      var fs = b.getAttribute("data-fotos"), grupo = $$("button[data-cap]", g);
+      if (fs) { list = JSON.parse(fs); grupo = [b]; }
+      else list = grupo.map(function (x) { var i2 = x.querySelector("img"); return [x.getAttribute("data-full"), x.getAttribute("data-alt") || (i2 ? i2.alt : ""), x.getAttribute("data-cap")]; });
+      opener = b; lb.hidden = false; window.tsuLock(true); show(grupo.indexOf(b));
       $("lbx").focus();
     });
-  });
-  $$("[data-open]").forEach(function (b) {
-    b.addEventListener("click", function () { var t = b.closest(".work").querySelector("button[data-cap]"); if (t) t.click(); });
   });
   lprev.addEventListener("click", function (e) { e.stopPropagation(); show(idx - 1); });
   lnext.addEventListener("click", function (e) { e.stopPropagation(); show(idx + 1); });
@@ -116,14 +92,7 @@ var WHATSAPP = "5562992206897";
 
   /* ---------- vídeos: play, pausa dos outros e carrossel ---------- */
   var vids = $$(".vcard video, .cs-media video");
-  var track = $("vtrack"), pv = $("vprev"), nx = $("vnext");
   function pauseAll(except) { vids.forEach(function (v) { if (v !== except && !v.paused) v.pause(); }); }
-  var navRow = pv.parentNode;
-  function updNav() {
-    pv.disabled = track.scrollLeft < 4;
-    nx.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-    navRow.hidden = pv.disabled && nx.disabled;          // tudo cabe na tela: sem setas inúteis
-  }
   vids.forEach(function (v) {
     var frame = v.parentNode, btn = frame.querySelector(".vplay");
     v.controls = false;
@@ -135,17 +104,53 @@ var WHATSAPP = "5562992206897";
     v.addEventListener("play", function () { pauseAll(v); frame.classList.add("playing"); v.controls = true; });
     v.addEventListener("ended", function () { frame.classList.remove("playing"); v.controls = false; v.currentTime = 0; });
   });
-  function step(dir) {
-    var c = track.querySelector(".vcard"); if (!c) return;
-    var gap = parseFloat(getComputedStyle(track).columnGap) || 18;
-    var w = c.getBoundingClientRect().width + gap;
-    track.scrollBy({ left: dir * w * Math.max(1, Math.floor(track.clientWidth / w)), behavior: "smooth" });
+  /* ---------- capa do projeto: o vídeo roda sem som quando aparece; o toque liga o som ---------- */
+  var pj = $("pjVid");
+  if (pj) {
+    var pv = pj.querySelector("video"), pf = pj.querySelector(".vframe"), som = pj.querySelector(".pj-som"), parado = false;
+    var rotulo = function () { som.textContent = pv.muted ? "Ativar som" : "Desligar som"; };
+    pv.addEventListener("play", function () { pf.classList.add("playing"); som.hidden = false; rotulo(); if (!pv.muted) pauseAll(pv); });
+    pj.querySelector(".vplay").addEventListener("click", function () { parado = false; pv.muted = false; pv.play(); });
+    som.addEventListener("click", function () { pv.muted = !pv.muted; if (!pv.muted) { pv.currentTime = 0; pauseAll(pv); } rotulo(); });
+    pv.addEventListener("click", function () { if (pv.paused) { parado = false; pv.play(); } else { parado = true; pv.pause(); pf.classList.remove("playing"); som.hidden = true; } });
+    vids.forEach(function (v) { v.addEventListener("play", function () { if (!pv.muted) { pv.muted = true; rotulo(); } }); });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (l) {
+      if (l[0].isIntersecting) { if (!window.TSU_RM && !parado && pv.paused) { pv.muted = true; var p = pv.play(); if (p && p.catch) p.catch(function () {}); } }
+      else if (!pv.paused) pv.pause();
+    }, { threshold: .35 }).observe(pj);
   }
-  pv.addEventListener("click", function () { step(-1); });
-  nx.addEventListener("click", function () { step(1); });
-  track.addEventListener("scroll", updNav, { passive: true });
-  window.addEventListener("resize", updNav);
-  updNav();
+
+  /* ---------- soluções: galeria "Mais projetos" ---------- */
+  var mb = $("maisBtn"), mg = $("maisGal");
+  mb.addEventListener("click", function () {
+    var abrir = mg.hidden, y = mb.getBoundingClientRect().top;
+    mg.hidden = !abrir; mb.setAttribute("aria-expanded", abrir ? "true" : "false"); mb.textContent = abrir ? "Mostrar menos" : "Mais projetos";
+    layout();
+  });
+
+  $$("#maisGal [data-open]").forEach(function (b) { b.addEventListener("click", function () { b.closest(".work").querySelector("button[data-cap]").click(); }); });
+  if ("IntersectionObserver" in window) {
+    var mo = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); mo.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
+    $$("#maisGal .work").forEach(function (w) { mo.observe(w); });
+  } else $$("#maisGal .work").forEach(function (w) { w.classList.add("in"); });
+
+  /* ---------- soluções: cartas empilham em qualquer tela (altura igual e base sempre visível) ---------- */
+  var cartas = $$(".sol"), larg = 0;
+  function pilha() {
+    if (window.innerWidth === larg) return;               // no celular a barra do navegador muda só a altura
+    larg = window.innerWidth;
+    var ins = cartas.map(function (c) { return c.querySelector(".sol-in"); }), cel = larg <= 900;
+    ins.forEach(function (n) { n.style.minHeight = ""; });
+    if (cel) { var mx = Math.max.apply(null, ins.map(function (n) { return n.offsetHeight; })); ins.forEach(function (n) { n.style.minHeight = mx + "px"; }); }
+    cartas.forEach(function (c, i) {
+      c.style.top = "";
+      var topo = parseFloat(getComputedStyle(c).top) || 0, h = c.offsetHeight;
+      if (topo + h > window.innerHeight - 8) c.style.top = Math.round(window.innerHeight - h - 8 - (cartas.length - 1 - i) * 5) + "px";
+    });
+    layout();
+  }
+  pilha(); window.addEventListener("resize", pilha); window.addEventListener("load", function () { larg = 0; pilha(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { larg = 0; pilha(); });
 
   /* ---------- contato: formulário vira mensagem no WhatsApp ---------- */
   var form = $("form");
@@ -156,7 +161,7 @@ var WHATSAPP = "5562992206897";
       var nome = form.nome.value.trim(), inte = form.interesse.value, loc = form.local.value.trim(), prazo = form.prazo.value, msg = form.mensagem.value.trim();
       var txt = "Olá, Natanael! Sou " + nome + ". Vim pelo site da Tsu. Design e quero um orçamento.\n\n" +
         "Projeto: " + inte + "\nLocal: " + loc + "\nPrazo: " + prazo + (msg ? "\nDetalhes: " + msg : "");
-      window.open(wa(txt), "_blank", "noopener");
+      var ir = document.createElement("a"); ir.href = wa(txt); ir.target = "_blank"; ir.rel = "noopener"; document.body.appendChild(ir); ir.click(); ir.remove();
       $("fMsgOk").textContent = "Pronto! Abrimos o WhatsApp com a sua mensagem. Se a janela não abriu, toque em “Chamar no WhatsApp”.";
     });
   }
@@ -256,9 +261,11 @@ var WHATSAPP = "5562992206897";
     }
     try {
       if (!window.TsuCard || !window.THREE) { fail(); return; }
-      window.TsuCard.mount(host, { idle: true, interactive: true, startSide: "front", tilt: 1, shadow: false, base: base })
+      // o cartão 3D só é montado quando chega perto da tela: a abertura fica leve
+      var montar = function () { window.TsuCard.mount(host, { idle: true, interactive: true, startSide: "front", tilt: 1, shadow: false, base: base })
         .then(function (c) { card = c; msg.hidden = true; if (logo || base !== "black") sync(); })
-        .catch(fail);
+        .catch(fail); };
+      if ("IntersectionObserver" in window) { var io3 = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { io3.disconnect(); montar(); } }, { rootMargin: "1400px 0px" }); io3.observe(host); } else montar();
     } catch (e) { fail(); return; }
     flip.addEventListener("click", function () { if (card) card.flip(); });
 
